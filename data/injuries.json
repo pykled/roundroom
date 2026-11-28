@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-28T17:01:46.080Z",
+  "fetched_at": "2026-11-28T23:48:53.382Z",
   "players": [
     {
       "name": "A.J. Brown",
       "position": "WR",
       "team": "NE",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Hamstring"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Thumb"
     },
     {
@@ -415,13 +415,6 @@
       "body_part": null
     },
     {
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Davante Adams",
       "position": "WR",
       "team": "LAR",
@@ -439,7 +432,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "status": "Questionable",
+      "status": "IR",
       "body_part": "Ankle"
     },
     {
@@ -1395,13 +1388,6 @@
       "body_part": "Achilles"
     },
     {
-      "name": "Mitchell Evans",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Achilles"
-    },
-    {
       "name": "Mo Alie-Cox",
       "position": "TE",
       "team": "IND",
@@ -1505,13 +1491,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "status": "IR",
-      "body_part": "Hip"
     },
     {
       "name": "Ray-Ray McCloud",
@@ -1724,13 +1703,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Tetairoa McMillan",
-      "position": "WR",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Foot"
-    },
-    {
       "name": "Tez Johnson",
       "position": "WR",
       "team": "TB",
@@ -1764,13 +1736,6 @@
       "team": "DET",
       "status": "IR",
       "body_part": "Knee - MCL"
-    },
-    {
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Tra Barnett",
