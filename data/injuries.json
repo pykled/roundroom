@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T07:45:53.301Z",
+  "fetched_at": "2026-11-29T17:01:12.320Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -21,6 +21,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Adam Randall",
+      "position": "RB",
+      "team": "BAL",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Adam Thielen",
@@ -49,13 +56,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Neck"
-    },
-    {
-      "name": "Andrei Iosivas",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Questionable",
-      "body_part": "Thumb"
     },
     {
       "name": "Anthony Firkser",
@@ -226,6 +226,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Carson Wentz",
+      "position": "QB",
+      "team": "MIN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Case Keenum",
       "position": "QB",
       "team": "CHI",
@@ -294,6 +301,13 @@
       "team": "GB",
       "status": "Out",
       "body_part": "Concussion"
+    },
+    {
+      "name": "CJ Donaldson",
+      "position": "RB",
+      "team": "NO",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Cole Burgess",
@@ -548,13 +562,6 @@
       "body_part": "Coach's Decision"
     },
     {
-      "name": "Drew Ogletree",
-      "position": "TE",
-      "team": "IND",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "DT Sheffield",
       "position": "WR",
       "team": null,
@@ -602,6 +609,13 @@
       "team": "SEA",
       "status": "IR",
       "body_part": "Shoulder"
+    },
+    {
+      "name": "Elijah Sarratt",
+      "position": "WR",
+      "team": "BAL",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Eric McAlister",
@@ -821,6 +835,13 @@
       "body_part": "Foot"
     },
     {
+      "name": "Jack Strand",
+      "position": "QB",
+      "team": "ATL",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Jahan Dotson",
       "position": "WR",
       "team": "ATL",
@@ -973,6 +994,13 @@
       "team": "KC",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Jelani Woods",
+      "position": "TE",
+      "team": "NYJ",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Jeremiah Webb",
@@ -1134,6 +1162,13 @@
       "team": "LAC",
       "status": "Out",
       "body_part": "Concussion"
+    },
+    {
+      "name": "Justin Joly",
+      "position": "TE",
+      "team": "MIA",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Juwan Johnson",
@@ -1353,6 +1388,20 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Matthew Wright",
+      "position": "K",
+      "team": "TEN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Max Brosmer",
+      "position": "QB",
+      "team": "MIN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "McCallan Castles",
       "position": "TE",
       "team": null,
@@ -1421,13 +1470,6 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Noah Fant",
-      "position": "TE",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Calf"
     },
     {
       "name": "Noah Whittington",
@@ -1591,6 +1633,13 @@
       "body_part": "Hamstring"
     },
     {
+      "name": "Shane Buechele",
+      "position": "QB",
+      "team": "IND",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Shane Zylstra",
       "position": "TE",
       "team": null,
@@ -1685,7 +1734,7 @@
       "name": "Tee Higgins",
       "position": "WR",
       "team": "CIN",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -1708,6 +1757,13 @@
       "team": "TB",
       "status": "Questionable",
       "body_part": "Illness"
+    },
+    {
+      "name": "Theo Johnson",
+      "position": "TE",
+      "team": "NYG",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Thomas Yassmin",
@@ -1904,6 +1960,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Hamstring"
+    },
+    {
+      "name": "Zach Wilson",
+      "position": "QB",
+      "team": "NO",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Zachariah Branch",
