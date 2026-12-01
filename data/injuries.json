@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T11:57:26.050Z",
+  "fetched_at": "2026-12-01T02:46:40.948Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -422,13 +422,6 @@
       "body_part": "Coach's Decision"
     },
     {
-      "name": "Dameon Pierce",
-      "position": "RB",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
-    },
-    {
       "name": "Dan Chisena",
       "position": "WR",
       "team": null,
@@ -537,8 +530,8 @@
       "name": "Deshaun Watson",
       "position": "QB",
       "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Undisclosed"
+      "status": "Out",
+      "body_part": "Knee"
     },
     {
       "name": "Desmond Reid",
@@ -653,6 +646,13 @@
       "body_part": "Calf"
     },
     {
+      "name": "Easton Stick",
+      "position": "QB",
+      "team": "TB",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
@@ -700,13 +700,6 @@
       "team": null,
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Feleipe Franks",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Wrist"
     },
     {
       "name": "Francis Owusu",
@@ -807,6 +800,13 @@
       "body_part": "Achilles"
     },
     {
+      "name": "Harrison Wallace III",
+      "position": "WR",
+      "team": "ARI",
+      "status": "Questionable",
+      "body_part": "Quadriceps"
+    },
+    {
       "name": "Hasise Dubois",
       "position": "WR",
       "team": null,
@@ -819,6 +819,13 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Haynes King",
+      "position": "QB",
+      "team": "CAR",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Ian Thomas",
@@ -1353,6 +1360,13 @@
       "body_part": "Foot"
     },
     {
+      "name": "Kyren Williams",
+      "position": "RB",
+      "team": "LAR",
+      "status": "Questionable",
+      "body_part": "Toe"
+    },
+    {
       "name": "Kyron Hudson",
       "position": "WR",
       "team": null,
@@ -1883,13 +1897,6 @@
       "team": "WAS",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Tez Johnson",
-      "position": "WR",
-      "team": "TB",
-      "status": "Questionable",
-      "body_part": "Illness"
     },
     {
       "name": "Theo Johnson",
