@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T02:46:40.948Z",
+  "fetched_at": "2026-12-01T22:55:05.254Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -530,8 +530,8 @@
       "name": "Deshaun Watson",
       "position": "QB",
       "team": "CLE",
-      "status": "Out",
-      "body_part": "Knee"
+      "status": "IR",
+      "body_part": "Knee - ACL"
     },
     {
       "name": "Desmond Reid",
@@ -609,6 +609,13 @@
       "team": "PIT",
       "status": "Out",
       "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Drew Lock",
+      "position": "QB",
+      "team": "SEA",
+      "status": "IR",
+      "body_part": "Elbow"
     },
     {
       "name": "DT Sheffield",
@@ -1339,6 +1346,13 @@
       "body_part": "Groin"
     },
     {
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "team": "TB",
+      "status": "Questionable",
+      "body_part": "Shoulder"
+    },
+    {
       "name": "Kenny Yeboah",
       "position": "TE",
       "team": "ARI",
@@ -1475,8 +1489,8 @@
       "name": "Malik Washington",
       "position": "WR",
       "team": "MIA",
-      "status": "Out",
-      "body_part": "Knee"
+      "status": "IR",
+      "body_part": "Knee - ACL"
     },
     {
       "name": "Malik Willis",
@@ -1519,13 +1533,6 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Matthew Wright",
-      "position": "K",
-      "team": "TEN",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Max Brosmer",
@@ -2042,8 +2049,8 @@
       "name": "Tyler Shough",
       "position": "QB",
       "team": "NO",
-      "status": "Questionable",
-      "body_part": "Shoulder"
+      "status": "Out",
+      "body_part": "Shoulder - AC Joint"
     },
     {
       "name": "Tyquan Thornton",
