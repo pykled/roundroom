@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:55:05.348Z",
+  "generated_at": "2026-12-02T21:46:52.229Z",
   "weights": {
     "sleeper": 0.2,
     "fantasypros": 0.55,
@@ -300,6 +300,7 @@
       "sources_count": 1,
       "composite_sf_adp": 27.56,
       "fantasypros_sf_adp": 42.05,
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -313,7 +314,6 @@
       "sources_count": 1,
       "composite_sf_adp": 26.23,
       "fantasypros_sf_adp": 36.03,
-      "injury_status": "Out",
       "bye": 5
     },
     {
@@ -500,7 +500,7 @@
       "sources_count": 1,
       "composite_sf_adp": 51.21,
       "fantasypros_sf_adp": 50.11,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -580,7 +580,6 @@
       "sources_count": 1,
       "composite_sf_adp": 40.5,
       "fantasypros_sf_adp": 48.54,
-      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -767,7 +766,7 @@
       "sources_count": 1,
       "composite_sf_adp": 63.44,
       "fantasypros_sf_adp": 69.65,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -820,6 +819,7 @@
       "sources_count": 1,
       "composite_sf_adp": 72.82,
       "fantasypros_sf_adp": 82.44,
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -846,7 +846,6 @@
       "sources_count": 1,
       "composite_sf_adp": 24.32,
       "fantasypros_sf_adp": 10.13,
-      "injury_status": "Questionable",
       "bye": 10
     },
     {
@@ -898,6 +897,7 @@
       "sources_count": 1,
       "composite_sf_adp": 82.02,
       "fantasypros_sf_adp": 99.82,
+      "injury_status": "Questionable",
       "bye": 9
     },
     {
@@ -924,7 +924,7 @@
       "sources_count": 1,
       "composite_sf_adp": 46.04,
       "fantasypros_sf_adp": 12.26,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 7
     },
     {
@@ -990,6 +990,7 @@
       "sources_count": 1,
       "composite_sf_adp": 87.44,
       "fantasypros_sf_adp": 109.33,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -1172,7 +1173,6 @@
       "sources_count": 1,
       "composite_sf_adp": 107.58,
       "fantasypros_sf_adp": 105.01,
-      "injury_status": "IR",
       "bye": 5
     },
     {
@@ -1254,7 +1254,7 @@
       "sources_count": 1,
       "composite_sf_adp": 59.11,
       "fantasypros_sf_adp": 23.18,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -1362,7 +1362,6 @@
       "sources_count": 1,
       "composite_sf_adp": 119.56,
       "fantasypros_sf_adp": 102.69,
-      "injury_status": "Sus",
       "bye": 10
     },
     {
@@ -1415,7 +1414,7 @@
       "sources_count": 1,
       "composite_sf_adp": 116.68,
       "fantasypros_sf_adp": 116.6,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -1442,6 +1441,7 @@
       "sources_count": 1,
       "composite_sf_adp": 122.43,
       "fantasypros_sf_adp": 136.6,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -1558,7 +1558,7 @@
       "sources_count": 1,
       "composite_sf_adp": 117.14,
       "fantasypros_sf_adp": 125.63,
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "bye": 10
     },
     {
@@ -1651,7 +1651,7 @@
       "sources_count": 1,
       "composite_sf_adp": 123.84,
       "fantasypros_sf_adp": 149.61,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 14
     },
     {
@@ -1719,7 +1719,7 @@
       "sources_count": 1,
       "composite_sf_adp": 144.97,
       "fantasypros_sf_adp": 145.26,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -1865,7 +1865,7 @@
       "sources_count": 1,
       "composite_sf_adp": 100.96,
       "fantasypros_sf_adp": 141.19,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -1931,7 +1931,7 @@
       "sources_count": 1,
       "composite_sf_adp": 182.1,
       "fantasypros_sf_adp": 151.82,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 7
     },
     {
@@ -1945,7 +1945,7 @@
       "sources_count": 1,
       "composite_sf_adp": 150.32,
       "fantasypros_sf_adp": 168,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -2035,7 +2035,6 @@
       "sources_count": 1,
       "composite_sf_adp": 153.27,
       "fantasypros_sf_adp": 156.45,
-      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -2126,7 +2125,7 @@
       "sources_count": 1,
       "composite_sf_adp": 178.28,
       "fantasypros_sf_adp": 170.12,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -2205,6 +2204,7 @@
       "sources_count": 1,
       "composite_sf_adp": 213.12,
       "fantasypros_sf_adp": 181.79,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -2652,7 +2652,7 @@
       "sources_count": 1,
       "composite_sf_adp": 218.87,
       "fantasypros_sf_adp": 190.06,
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "bye": 7
     },
     {
@@ -3047,7 +3047,6 @@
       "sources_count": 1,
       "composite_sf_adp": 198.85,
       "fantasypros_sf_adp": 213.82,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -3345,7 +3344,6 @@
       "sources_count": 1,
       "composite_sf_adp": 212.6,
       "fantasypros_sf_adp": 212.6,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -3448,6 +3446,7 @@
       "sources_count": 1,
       "composite_sf_adp": 238.3,
       "fantasypros_sf_adp": 228.95,
+      "injury_status": "Questionable",
       "bye": 7
     },
     {
@@ -3473,7 +3472,6 @@
       "sources_count": 1,
       "composite_sf_adp": 226.12,
       "fantasypros_sf_adp": 226.12,
-      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -3513,6 +3511,7 @@
       "sources_count": 1,
       "composite_sf_adp": 239.32,
       "fantasypros_sf_adp": 239.32,
+      "injury_status": "Questionable",
       "bye": 9
     },
     {
@@ -3552,6 +3551,7 @@
       "sources_count": 1,
       "composite_sf_adp": 248.51,
       "fantasypros_sf_adp": 248.51,
+      "injury_status": "IR",
       "bye": 5
     },
     {
@@ -3717,6 +3717,7 @@
       "sources_count": 1,
       "composite_sf_adp": 255.01,
       "fantasypros_sf_adp": 239.91,
+      "injury_status": "Questionable",
       "bye": 5
     },
     {
@@ -3841,7 +3842,7 @@
       "sources_count": 1,
       "composite_sf_adp": 254.95,
       "fantasypros_sf_adp": 254.95,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -4010,7 +4011,6 @@
       "sources_count": 1,
       "composite_sf_adp": 220,
       "fantasypros_sf_adp": 220,
-      "injury_status": "Out",
       "bye": 6
     },
     {
@@ -4163,7 +4163,6 @@
       "sources_count": 1,
       "composite_sf_adp": 253.15,
       "fantasypros_sf_adp": 253.15,
-      "injury_status": "Out",
       "bye": 8
     },
     {
@@ -4292,7 +4291,6 @@
       "sources_count": 1,
       "composite_sf_adp": 260.66,
       "fantasypros_sf_adp": 260.66,
-      "injury_status": "Out",
       "bye": 7
     },
     {
@@ -4332,7 +4330,7 @@
       "sources_count": 1,
       "composite_sf_adp": 201.45,
       "fantasypros_sf_adp": 268,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "bye": 7
     },
     {
@@ -4671,7 +4669,6 @@
       "sources_count": 1,
       "composite_sf_adp": 291.78,
       "fantasypros_sf_adp": 291.78,
-      "injury_status": "Out",
       "bye": 9
     },
     {
@@ -4712,7 +4709,6 @@
       "sources_count": 1,
       "composite_sf_adp": 267.28,
       "fantasypros_sf_adp": 267.28,
-      "injury_status": "Out",
       "bye": 10
     },
     {
@@ -5075,7 +5071,7 @@
       "sources_count": 1,
       "composite_sf_adp": 279.98,
       "fantasypros_sf_adp": 279.98,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 7
     },
     {
@@ -5089,7 +5085,7 @@
       "sources_count": 1,
       "composite_sf_adp": 187.58,
       "fantasypros_sf_adp": 187.58,
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "bye": 14
     },
     {
@@ -5258,7 +5254,7 @@
       "sources_count": 1,
       "composite_sf_adp": 293.74,
       "fantasypros_sf_adp": 293.74,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 7
     },
     {
@@ -5272,7 +5268,7 @@
       "sources_count": 1,
       "composite_sf_adp": 287.5,
       "fantasypros_sf_adp": 287.5,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -5286,7 +5282,6 @@
       "sources_count": 1,
       "composite_sf_adp": 291.58,
       "fantasypros_sf_adp": 291.58,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -5415,7 +5410,6 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 336.67,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -5429,6 +5423,7 @@
       "sources_count": 1,
       "composite_sf_adp": 211.4,
       "fantasypros_sf_adp": 211.4,
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -5803,7 +5798,6 @@
       "sources_count": 1,
       "composite_sf_adp": 230.17,
       "fantasypros_sf_adp": 230.17,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -5970,7 +5964,6 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 351.2,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -6010,6 +6003,7 @@
       "sources_count": 1,
       "composite_sf_adp": 259.44,
       "fantasypros_sf_adp": 259.44,
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -6115,7 +6109,6 @@
       "sources_count": 1,
       "composite_sf_adp": 310.77,
       "fantasypros_sf_adp": 310.77,
-      "injury_status": "Out",
       "bye": 6
     },
     {
@@ -6270,7 +6263,6 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 357.5,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -6336,7 +6328,6 @@
       "sources_count": 1,
       "composite_sf_adp": 248,
       "fantasypros_sf_adp": 248,
-      "injury_status": "Out",
       "bye": 9
     },
     {
@@ -6626,7 +6617,6 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 367,
-      "injury_status": "Out",
       "bye": 5
     },
     {
@@ -6835,7 +6825,6 @@
       "sources_count": 1,
       "composite_sf_adp": 320.33,
       "fantasypros_sf_adp": 320.33,
-      "injury_status": "Out",
       "bye": 9
     },
     {
@@ -7160,7 +7149,6 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 388,
-      "injury_status": "Out",
       "bye": 11
     },
     {
@@ -7251,7 +7239,6 @@
       "sources_count": 1,
       "composite_sf_adp": 329.33,
       "fantasypros_sf_adp": 329.33,
-      "injury_status": "Out",
       "bye": 10
     },
     {
@@ -7278,7 +7265,6 @@
       "sources_count": 1,
       "composite_sf_adp": 324.5,
       "fantasypros_sf_adp": 324.5,
-      "injury_status": "Out",
       "bye": 7
     },
     {
