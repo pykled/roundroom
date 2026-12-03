@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T21:46:52.134Z",
+  "fetched_at": "2026-12-03T21:38:47.047Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -436,6 +436,13 @@
       "body_part": "Hamstring"
     },
     {
+      "name": "David Montgomery",
+      "position": "RB",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Foot"
+    },
+    {
       "name": "David Njoku",
       "position": "TE",
       "team": "LAC",
@@ -546,6 +553,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "DK Metcalf",
+      "position": "WR",
+      "team": "PIT",
+      "status": "Questionable",
+      "body_part": "Groin"
     },
     {
       "name": "Dominic Richardson",
@@ -730,6 +744,13 @@
       "body_part": "Shoulder"
     },
     {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "team": "MIA",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Greg Zuerlein",
       "position": "K",
       "team": null,
@@ -908,7 +929,7 @@
       "name": "Jalen Royals",
       "position": "WR",
       "team": "KC",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Ankle"
     },
     {
@@ -938,6 +959,13 @@
       "team": "ARI",
       "status": "IR",
       "body_part": "Foot"
+    },
+    {
+      "name": "James Cook III",
+      "position": "RB",
+      "team": "BUF",
+      "status": "Questionable",
+      "body_part": "Illness"
     },
     {
       "name": "Jared Wayne",
@@ -1258,7 +1286,7 @@
       "name": "Kenny Gainwell",
       "position": "RB",
       "team": "TB",
-      "status": "Questionable",
+      "status": "IR",
       "body_part": "Shoulder"
     },
     {
@@ -1416,6 +1444,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Hamstring"
+    },
+    {
       "name": "Marvin Jones",
       "position": "WR",
       "team": null,
@@ -1444,6 +1479,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Matthew Golden",
+      "position": "WR",
+      "team": "GB",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "McCallan Castles",
       "position": "TE",
       "team": null,
@@ -1456,6 +1498,13 @@
       "team": "MIN",
       "status": "Out",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "team": "PIT",
+      "status": "Questionable",
+      "body_part": "Foot"
     },
     {
       "name": "Michael Wilson",
@@ -1507,6 +1556,20 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Myles Price",
+      "position": "WR",
+      "team": "MIN",
+      "status": "Questionable",
+      "body_part": "Groin"
+    },
+    {
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Concussion"
+    },
+    {
       "name": "Nikola Kalinic",
       "position": "TE",
       "team": "CHI",
@@ -1514,11 +1577,25 @@
       "body_part": "Knee"
     },
     {
+      "name": "Noah Fant",
+      "position": "TE",
+      "team": "NO",
+      "status": "Questionable",
+      "body_part": "Calf"
+    },
+    {
       "name": "Noah Whittington",
       "position": "RB",
       "team": "HOU",
       "status": "Out",
       "body_part": "Quadriceps"
+    },
+    {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "team": "MIA",
+      "status": "Questionable",
+      "body_part": "Ankle"
     },
     {
       "name": "Omar Cooper Jr.",
@@ -1540,6 +1617,13 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "team": "PIT",
+      "status": "Questionable",
+      "body_part": "Illness"
     },
     {
       "name": "Patrick Taylor",
@@ -1603,6 +1687,13 @@
       "team": null,
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "Reggie Gilliam",
+      "position": "RB",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Knee"
     },
     {
       "name": "Ricky Pearsall",
@@ -1808,11 +1899,25 @@
       "body_part": "Knee - MCL"
     },
     {
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "team": "CAR",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Tra Barnett",
       "position": "RB",
       "team": null,
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "Tre' Harris",
+      "position": "WR",
+      "team": "LAC",
+      "status": "Questionable",
+      "body_part": "Arm"
     },
     {
       "name": "TreVeyon Henderson",
@@ -1969,6 +2074,13 @@
       "body_part": "Hamstring"
     },
     {
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Foot"
+    },
+    {
       "name": "Xavier Legette",
       "position": "WR",
       "team": "CAR",
@@ -1979,6 +2091,13 @@
       "name": "Xavier Weaver",
       "position": "WR",
       "team": null,
+      "status": "Questionable",
+      "body_part": "Hamstring"
+    },
+    {
+      "name": "Zachariah Branch",
+      "position": "WR",
+      "team": "ATL",
       "status": "Questionable",
       "body_part": "Hamstring"
     },
