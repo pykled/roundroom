@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T11:07:42.500Z",
+  "fetched_at": "2026-12-04T21:02:46.236Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -145,7 +145,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -191,13 +191,6 @@
       "body_part": "Ankle"
     },
     {
-      "name": "Brock Purdy",
-      "position": "QB",
-      "team": "SF",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Bryce Ford-Wheaton",
       "position": "WR",
       "team": null,
@@ -236,7 +229,7 @@
       "name": "Carson Beck",
       "position": "QB",
       "team": "ARI",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Back"
     },
     {
@@ -278,7 +271,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -429,13 +422,6 @@
       "body_part": null
     },
     {
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Davante Adams",
       "position": "WR",
       "team": "LAR",
@@ -523,7 +509,7 @@
       "name": "Derius Davis",
       "position": "WR",
       "team": "LAC",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
@@ -560,13 +546,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "DK Metcalf",
-      "position": "WR",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Groin"
     },
     {
       "name": "Dominic Richardson",
@@ -679,6 +658,13 @@
       "team": null,
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "Feleipe Franks",
+      "position": "TE",
+      "team": "CAR",
+      "status": "Questionable",
+      "body_part": "Wrist"
     },
     {
       "name": "Francis Owusu",
@@ -894,7 +880,7 @@
       "name": "Jahan Dotson",
       "position": "WR",
       "team": "ATL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -989,17 +975,10 @@
       "body_part": "Foot"
     },
     {
-      "name": "James Cook III",
-      "position": "RB",
-      "team": "BUF",
-      "status": "Questionable",
-      "body_part": "Illness"
-    },
-    {
       "name": "Jared Wayne",
       "position": "WR",
       "team": "MIA",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Quadriceps"
     },
     {
@@ -1094,13 +1073,6 @@
       "body_part": "Foot"
     },
     {
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Hip"
-    },
-    {
       "name": "Jimmy Holiday",
       "position": "WR",
       "team": "KC",
@@ -1113,6 +1085,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Joe Burrow",
+      "position": "QB",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Ankle"
     },
     {
       "name": "Joe Forson",
@@ -1241,13 +1220,6 @@
       "body_part": "Concussion"
     },
     {
-      "name": "Juwan Johnson",
-      "position": "TE",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Hamstring"
-    },
-    {
       "name": "Kadarius Calloway",
       "position": "RB",
       "team": null,
@@ -1265,7 +1237,7 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Toe"
     },
     {
@@ -1274,20 +1246,6 @@
       "team": "HOU",
       "status": "Questionable",
       "body_part": "Hip"
-    },
-    {
-      "name": "KC Concepcion Jr.",
-      "position": "WR",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Hamstring"
-    },
-    {
-      "name": "Keaton Mitchell",
-      "position": "RB",
-      "team": "LAC",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Kejon Owens",
@@ -1335,8 +1293,8 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "status": "Doubtful",
-      "body_part": "Knee"
+      "status": "Out",
+      "body_part": "Knee - MCL"
     },
     {
       "name": "Kye Robichaux",
@@ -1412,7 +1370,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Neck"
     },
     {
@@ -1430,18 +1388,11 @@
       "body_part": "Ankle"
     },
     {
-      "name": "Mack Hollins",
-      "position": "WR",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Thigh"
+      "status": "Out",
+      "body_part": "Quadriceps"
     },
     {
       "name": "Malik Davis",
@@ -1542,6 +1493,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Michael Penix Jr.",
+      "position": "QB",
+      "team": "ATL",
+      "status": "Questionable",
+      "body_part": "Back"
+    },
+    {
       "name": "Michael Pittman Jr.",
       "position": "WR",
       "team": "PIT",
@@ -1617,13 +1575,6 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Noah Fant",
-      "position": "TE",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Calf"
     },
     {
       "name": "Noah Whittington",
@@ -1722,13 +1673,6 @@
       "team": null,
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Reggie Gilliam",
-      "position": "RB",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Ricky Pearsall",
@@ -1932,13 +1876,6 @@
       "team": "DET",
       "status": "IR",
       "body_part": "Knee - MCL"
-    },
-    {
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Tra Barnett",
@@ -2161,7 +2098,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Back"
     }
   ]
