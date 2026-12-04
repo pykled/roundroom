@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T21:38:47.047Z",
+  "fetched_at": "2026-12-04T11:07:42.500Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -359,6 +359,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "status": "Questionable",
+      "body_part": "Hip"
+    },
+    {
       "name": "D.J. Montgomery",
       "position": "WR",
       "team": "IND",
@@ -709,6 +716,13 @@
       "body_part": "Elbow"
     },
     {
+      "name": "Garrett Nussmeier",
+      "position": "QB",
+      "team": "KC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Gee Scott",
       "position": "TE",
       "team": null,
@@ -770,6 +784,13 @@
       "team": "CLE",
       "status": "Questionable",
       "body_part": "Concussion"
+    },
+    {
+      "name": "Harrison Butker",
+      "position": "K",
+      "team": "KC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Harrison Wallace III",
@@ -861,6 +882,13 @@
       "team": "SEA",
       "status": "Out",
       "body_part": "Foot"
+    },
+    {
+      "name": "Jadarian Price",
+      "position": "RB",
+      "team": "SEA",
+      "status": "Questionable",
+      "body_part": "Knee"
     },
     {
       "name": "Jahan Dotson",
@@ -1087,13 +1115,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Joe Burrow",
-      "position": "QB",
-      "team": "CIN",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Joe Forson",
       "position": "WR",
       "team": "KC",
@@ -1141,6 +1162,13 @@
       "team": "DAL",
       "status": "Questionable",
       "body_part": "Ankle"
+    },
+    {
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "team": "GB",
+      "status": "Questionable",
+      "body_part": "Lower Back"
     },
     {
       "name": "Jordan Addison",
@@ -1232,6 +1260,13 @@
       "team": null,
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "KaVontae Turpin",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Questionable",
+      "body_part": "Toe"
     },
     {
       "name": "Kayshon Boutte",
@@ -1486,6 +1521,13 @@
       "body_part": "Ankle"
     },
     {
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "team": "LAR",
+      "status": "Questionable",
+      "body_part": "Shoulder"
+    },
+    {
       "name": "McCallan Castles",
       "position": "TE",
       "team": null,
@@ -1589,13 +1631,6 @@
       "team": "HOU",
       "status": "Out",
       "body_part": "Quadriceps"
-    },
-    {
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Omar Cooper Jr.",
@@ -1967,6 +2002,13 @@
       "team": "NO",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Ty Simpson",
+      "position": "QB",
+      "team": "LAR",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Tyjae Spears",
