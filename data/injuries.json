@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T13:33:12.246Z",
+  "fetched_at": "2026-12-05T21:57:43.515Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -138,7 +138,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Hamstring"
     },
     {
@@ -212,13 +212,6 @@
       "body_part": "Calf"
     },
     {
-      "name": "Camden Brown",
-      "position": "WR",
-      "team": "DAL",
-      "status": "Questionable",
-      "body_part": "Illness"
-    },
-    {
       "name": "Carnell Tate",
       "position": "WR",
       "team": "TEN",
@@ -271,7 +264,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Shoulder"
     },
     {
@@ -350,13 +343,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
-      "status": "Questionable",
-      "body_part": "Hip"
     },
     {
       "name": "D.J. Montgomery",
@@ -611,13 +597,6 @@
       "body_part": "Achilles"
     },
     {
-      "name": "Dyami Brown",
-      "position": "WR",
-      "team": "WAS",
-      "status": "IR",
-      "body_part": "Calf"
-    },
-    {
       "name": "Elijah Arroyo",
       "position": "TE",
       "team": "SEA",
@@ -751,13 +730,6 @@
       "body_part": "Achilles"
     },
     {
-      "name": "Harold Fannin Jr.",
-      "position": "TE",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Harrison Butker",
       "position": "K",
       "team": "KC",
@@ -852,8 +824,8 @@
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
-      "status": "Questionable",
-      "body_part": "Knee"
+      "status": "Out",
+      "body_part": "Knee - ACL"
     },
     {
       "name": "Jahan Dotson",
@@ -880,7 +852,7 @@
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -908,7 +880,7 @@
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Knee - PCL"
     },
     {
@@ -1104,7 +1076,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -1643,7 +1615,7 @@
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Knee"
     },
     {
@@ -1671,7 +1643,7 @@
       "name": "Romeo Doubs",
       "position": "WR",
       "team": "NE",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Shoulder"
     },
     {
