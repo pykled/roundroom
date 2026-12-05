@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T21:02:46.236Z",
+  "fetched_at": "2026-12-05T03:42:27.403Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -86,13 +86,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Ben Skowronek",
       "position": "WR",
       "team": "PIT",
@@ -117,7 +110,7 @@
       "name": "Bhayshul Tuten",
       "position": "RB",
       "team": "JAX",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -152,15 +145,8 @@
       "name": "Brenton Strange",
       "position": "TE",
       "team": "JAX",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
-    },
-    {
-      "name": "Brevin Jordan",
-      "position": "TE",
-      "team": "HOU",
-      "status": "Questionable",
-      "body_part": "Finger"
     },
     {
       "name": "Brian Robinson Jr.",
@@ -191,6 +177,13 @@
       "body_part": "Ankle"
     },
     {
+      "name": "Brock Purdy",
+      "position": "QB",
+      "team": "SF",
+      "status": "Questionable",
+      "body_part": "Personal"
+    },
+    {
       "name": "Bryce Ford-Wheaton",
       "position": "WR",
       "team": null,
@@ -215,8 +208,15 @@
       "name": "Cam Skattebo",
       "position": "RB",
       "team": "NYG",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Calf"
+    },
+    {
+      "name": "Camden Brown",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Questionable",
+      "body_part": "Illness"
     },
     {
       "name": "Carnell Tate",
@@ -390,7 +390,7 @@
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -427,13 +427,6 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Hamstring"
-    },
-    {
-      "name": "David Montgomery",
-      "position": "RB",
-      "team": "HOU",
-      "status": "Questionable",
-      "body_part": "Foot"
     },
     {
       "name": "David Njoku",
@@ -474,7 +467,7 @@
       "name": "Deebo Samuel Sr.",
       "position": "WR",
       "team": "SF",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -744,13 +737,6 @@
       "body_part": "Shoulder"
     },
     {
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Greg Zuerlein",
       "position": "K",
       "team": null,
@@ -777,13 +763,6 @@
       "team": "KC",
       "status": "Out",
       "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "team": "ARI",
-      "status": "Questionable",
-      "body_part": "Quadriceps"
     },
     {
       "name": "Hasise Dubois",
@@ -912,13 +891,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Jalen Brooks",
       "position": "WR",
       "team": "ARI",
@@ -959,13 +931,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Jameis Winston",
-      "position": "QB",
-      "team": "NYG",
-      "status": "Questionable",
-      "body_part": "Hamstring"
     },
     {
       "name": "James Conner",
@@ -1157,13 +1122,6 @@
       "body_part": "Thumb"
     },
     {
-      "name": "Jordan Watkins",
-      "position": "WR",
-      "team": "SF",
-      "status": "Questionable",
-      "body_part": "Groin"
-    },
-    {
       "name": "Jordan Whittington",
       "position": "WR",
       "team": "LAR",
@@ -1244,7 +1202,7 @@
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hip"
     },
     {
@@ -1308,6 +1266,13 @@
       "position": "WR",
       "team": null,
       "status": "Questionable",
+      "body_part": "Undisclosed"
+    },
+    {
+      "name": "LaJohntay Wester",
+      "position": "WR",
+      "team": "NYG",
+      "status": "Out",
       "body_part": "Undisclosed"
     },
     {
@@ -1566,7 +1531,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
@@ -1594,7 +1559,7 @@
       "name": "Parker Washington",
       "position": "WR",
       "team": "JAX",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -1638,13 +1603,6 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Knee - MCL"
-    },
-    {
-      "name": "Quintin Morris",
-      "position": "TE",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Raheem Blackshear",
@@ -1715,13 +1673,6 @@
       "team": "NE",
       "status": "IR",
       "body_part": "Shoulder"
-    },
-    {
-      "name": "Saquon Barkley",
-      "position": "RB",
-      "team": "PHI",
-      "status": "Questionable",
-      "body_part": "Neck"
     },
     {
       "name": "Sergio Bailey II",
@@ -1799,6 +1750,13 @@
       "team": "PHI",
       "status": "IR",
       "body_part": "Abdomen"
+    },
+    {
+      "name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Shoulder"
     },
     {
       "name": "Tanner Hudson",
@@ -1918,13 +1876,6 @@
       "team": "ATL",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Treylon Burks",
-      "position": "WR",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Hip"
     },
     {
       "name": "Treyvhon Saunders",
@@ -2051,13 +2002,6 @@
       "team": "IND",
       "status": "Out",
       "body_part": "Hamstring"
-    },
-    {
-      "name": "Will Shipley",
-      "position": "RB",
-      "team": "PHI",
-      "status": "Questionable",
-      "body_part": "Foot"
     },
     {
       "name": "Xavier Legette",
