@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:59:21.364Z",
+  "fetched_at": "2026-12-07T03:39:46.662Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -217,6 +217,13 @@
       "team": "DEN",
       "status": "IR",
       "body_part": "Lower Body"
+    },
+    {
+      "name": "Caleb Williams",
+      "position": "QB",
+      "team": "CHI",
+      "status": "Questionable",
+      "body_part": "Finger"
     },
     {
       "name": "Calvin Austin III",
@@ -597,6 +604,13 @@
       "body_part": "Ankle"
     },
     {
+      "name": "Drew Allar",
+      "position": "QB",
+      "team": "PIT",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Drew Lock",
       "position": "QB",
       "team": "SEA",
@@ -635,6 +649,13 @@
       "name": "Easton Stick",
       "position": "QB",
       "team": "TB",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Eli Heidenreich",
+      "position": "RB",
+      "team": "PIT",
       "status": "Out",
       "body_part": "Coach's Decision"
     },
@@ -1227,6 +1248,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Kaden Wetjen",
+      "position": "WR",
+      "team": "PIT",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Kaleb Barker",
       "position": "QB",
       "team": null,
@@ -1458,13 +1486,6 @@
       "body_part": "Coach's Decision"
     },
     {
-      "name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "team": "HOU",
-      "status": "Questionable",
-      "body_part": "Hamstring"
-    },
-    {
       "name": "Marvin Jones",
       "position": "WR",
       "team": null,
@@ -1533,13 +1554,6 @@
       "team": "ATL",
       "status": "Out",
       "body_part": "Shoulder"
-    },
-    {
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Foot"
     },
     {
       "name": "Michael Wilson",
@@ -1612,6 +1626,13 @@
       "body_part": "Quadriceps"
     },
     {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "team": "MIA",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Omar Cooper Jr.",
       "position": "WR",
       "team": "NYJ",
@@ -1631,13 +1652,6 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Pat Freiermuth",
-      "position": "TE",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Illness"
     },
     {
       "name": "Patrick Taylor",
@@ -1710,6 +1724,13 @@
       "body_part": "Knee - PCL"
     },
     {
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
+      "status": "Questionable",
+      "body_part": "Head"
+    },
+    {
       "name": "RJ Maryland",
       "position": "TE",
       "team": null,
@@ -1757,6 +1778,13 @@
       "team": "IND",
       "status": "Out",
       "body_part": "Hamstring"
+    },
+    {
+      "name": "Seydou Traore",
+      "position": "TE",
+      "team": "MIA",
+      "status": "Questionable",
+      "body_part": "Calf"
     },
     {
       "name": "Shane Buechele",
