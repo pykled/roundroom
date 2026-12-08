@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T15:53:04.676Z",
+  "fetched_at": "2026-12-08T05:14:47.001Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -506,6 +506,13 @@
       "body_part": "Shoulder"
     },
     {
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Demond Claiborne",
       "position": "RB",
       "team": "MIN",
@@ -819,13 +826,6 @@
       "team": "LV",
       "status": "Questionable",
       "body_part": "Ankle"
-    },
-    {
-      "name": "Ihmir Smith-Marsette",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
     },
     {
       "name": "Irv Smith",
@@ -1192,6 +1192,13 @@
       "body_part": "Ankle"
     },
     {
+      "name": "Jordan Addison",
+      "position": "WR",
+      "team": "MIN",
+      "status": "Questionable",
+      "body_part": "Thumb"
+    },
+    {
       "name": "Jordan Whittington",
       "position": "WR",
       "team": "LAR",
@@ -1351,6 +1358,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Foot"
+    },
+    {
+      "name": "Kyren Williams",
+      "position": "RB",
+      "team": "LAR",
+      "status": "Questionable",
+      "body_part": "Toe"
     },
     {
       "name": "Kyron Hudson",
@@ -1605,6 +1619,13 @@
       "body_part": "Groin"
     },
     {
+      "name": "Nick Mullens",
+      "position": "QB",
+      "team": "SEA",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
@@ -1717,6 +1738,13 @@
       "body_part": null
     },
     {
+      "name": "Reggie Gilliam",
+      "position": "RB",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Ricky Pearsall",
       "position": "WR",
       "team": "SF",
@@ -1783,7 +1811,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Calf"
     },
     {
