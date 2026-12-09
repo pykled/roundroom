@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T18:52:44.788Z",
+  "fetched_at": "2026-12-09T04:55:22.540Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -247,13 +247,6 @@
       "body_part": "Back"
     },
     {
-      "name": "Carson Steele",
-      "position": "RB",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Shoulder"
-    },
-    {
       "name": "Carson Towt",
       "position": "TE",
       "team": "IND",
@@ -287,6 +280,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Knee"
+    },
+    {
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Questionable",
+      "body_part": "Ankle"
     },
     {
       "name": "Chase Roberts",
@@ -413,13 +413,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Dalevon Campbell",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Leg"
     },
     {
       "name": "Dallas Goedert",
@@ -1031,6 +1024,13 @@
       "body_part": "Pectoral"
     },
     {
+      "name": "Javonte Williams",
+      "position": "RB",
+      "team": "DAL",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Jawhar Jordan",
       "position": "RB",
       "team": "HOU",
@@ -1141,13 +1141,6 @@
       "team": "KC",
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Joe Mixon",
-      "position": "RB",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Foot"
     },
     {
       "name": "Joe Royer",
@@ -1500,13 +1493,6 @@
       "body_part": "Coach's Decision"
     },
     {
-      "name": "Marvin Jones",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
-    },
-    {
       "name": "Mason Fine",
       "position": "QB",
       "team": null,
@@ -1759,13 +1745,6 @@
       "body_part": "Concussion"
     },
     {
-      "name": "RJ Maryland",
-      "position": "TE",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Hamstring"
-    },
-    {
       "name": "Robbie Ouzts",
       "position": "RB",
       "team": "SEA",
@@ -1811,7 +1790,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Calf"
     },
     {
@@ -1883,6 +1862,13 @@
       "team": "HOU",
       "status": "Questionable",
       "body_part": "Shoulder"
+    },
+    {
+      "name": "Tanner Conner",
+      "position": "TE",
+      "team": "NE",
+      "status": "Out",
+      "body_part": "Undisclosed"
     },
     {
       "name": "Tanner Hudson",
@@ -2093,13 +2079,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Knee - ACL"
-    },
-    {
-      "name": "Tyrone Broden",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
     },
     {
       "name": "Tyrone Tracy Jr.",
