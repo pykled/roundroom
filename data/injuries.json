@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T14:56:56.280Z",
+  "fetched_at": "2026-12-13T06:31:14.465Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -464,6 +464,13 @@
       "body_part": "Hand"
     },
     {
+      "name": "DeAndre Carter",
+      "position": "WR",
+      "team": "DET",
+      "status": "Questionable",
+      "body_part": "Abdomen"
+    },
+    {
       "name": "Deebo Samuel Sr.",
       "position": "WR",
       "team": "SF",
@@ -754,7 +761,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Back"
     },
     {
@@ -826,13 +833,6 @@
       "team": "SF",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Jalen Brooks",
@@ -1251,7 +1251,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Neck"
     },
     {
@@ -1419,8 +1419,8 @@
       "name": "Parker Washington",
       "position": "WR",
       "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Shoulder"
+      "status": "Out",
+      "body_part": "Shoulder - AC Joint"
     },
     {
       "name": "Parris Campbell",
@@ -1463,13 +1463,6 @@
       "team": "CLE",
       "status": "Out",
       "body_part": "Concussion"
-    },
-    {
-      "name": "Quintin Morris",
-      "position": "TE",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Raheem Blackshear",
@@ -1521,13 +1514,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Robert Tonyan",
-      "position": "TE",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Illness"
-    },
-    {
       "name": "Robert Woods",
       "position": "WR",
       "team": null,
@@ -1545,7 +1531,7 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -1615,7 +1601,7 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Abdomen"
     },
     {
@@ -1832,7 +1818,7 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "team": "NYG",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Hamstring"
     },
     {
