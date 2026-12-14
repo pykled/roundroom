@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T23:56:36.461Z",
+  "fetched_at": "2026-12-14T14:37:05.683Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -471,6 +471,13 @@
       "body_part": "Calf"
     },
     {
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "team": "NYG",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Darren Carrington",
       "position": "WR",
       "team": null,
@@ -905,6 +912,13 @@
       "body_part": "Foot"
     },
     {
+      "name": "Jack Bech",
+      "position": "WR",
+      "team": "LV",
+      "status": "Questionable",
+      "body_part": "Concussion"
+    },
+    {
       "name": "Jack Strand",
       "position": "QB",
       "team": "ATL",
@@ -1192,13 +1206,6 @@
       "body_part": "Back"
     },
     {
-      "name": "Josh Jacobs",
-      "position": "RB",
-      "team": "GB",
-      "status": "Questionable",
-      "body_part": "Finger"
-    },
-    {
       "name": "Josh Kattus",
       "position": "TE",
       "team": null,
@@ -1463,6 +1470,13 @@
       "team": "HOU",
       "status": "Questionable",
       "body_part": "Concussion"
+    },
+    {
+      "name": "MarShawn Lloyd",
+      "position": "RB",
+      "team": "GB",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Mason Fine",
@@ -1794,6 +1808,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Skyler Bell",
+      "position": "WR",
+      "team": "BUF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
@@ -1981,6 +2002,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "team": "GB",
+      "status": "Out",
+      "body_part": "Knee"
     },
     {
       "name": "Ty Chandler",
