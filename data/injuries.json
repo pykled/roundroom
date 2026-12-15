@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T14:37:05.683Z",
+  "fetched_at": "2026-12-15T12:52:34.826Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -133,13 +133,6 @@
       "team": null,
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Bhayshul Tuten",
-      "position": "RB",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Blake Grupe",
@@ -352,6 +345,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Chris Thompson",
       "position": "WR",
       "team": null,
@@ -371,6 +371,13 @@
       "team": "NO",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "CJ Williams",
+      "position": "WR",
+      "team": "JAX",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Cole Burgess",
@@ -506,6 +513,13 @@
       "body_part": "Foot"
     },
     {
+      "name": "David Njoku",
+      "position": "TE",
+      "team": "LAC",
+      "status": "Questionable",
+      "body_part": "Shoulder"
+    },
+    {
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
@@ -539,6 +553,13 @@
       "team": "DET",
       "status": "Out",
       "body_part": "Abdomen"
+    },
+    {
+      "name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "team": "SF",
+      "status": "Questionable",
+      "body_part": "Shoulder"
     },
     {
       "name": "Demond Claiborne",
@@ -646,6 +667,13 @@
       "body_part": "Ankle"
     },
     {
+      "name": "Drew Allar",
+      "position": "QB",
+      "team": "PIT",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Drew Lock",
       "position": "QB",
       "team": "SEA",
@@ -691,6 +719,13 @@
       "name": "Easton Stick",
       "position": "QB",
       "team": "TB",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Eli Heidenreich",
+      "position": "RB",
+      "team": "PIT",
       "status": "Out",
       "body_part": "Coach's Decision"
     },
@@ -1255,6 +1290,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Kaden Wetjen",
+      "position": "WR",
+      "team": "PIT",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Kaleb Barker",
       "position": "QB",
       "team": null,
@@ -1430,6 +1472,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Mac Jones",
+      "position": "QB",
+      "team": "SF",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Malik Benson",
       "position": "WR",
       "team": "LV",
@@ -1540,6 +1589,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Leg"
+    },
+    {
+      "name": "Mike Evans",
+      "position": "WR",
+      "team": "SF",
+      "status": "Questionable",
+      "body_part": "Achilles"
     },
     {
       "name": "Mitch Tinsley",
@@ -1703,13 +1759,6 @@
       "body_part": "Knee - PCL"
     },
     {
-      "name": "Rico Dowdle",
-      "position": "RB",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Robbie Ouzts",
       "position": "RB",
       "team": "SEA",
@@ -1832,7 +1881,7 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -1962,6 +2011,13 @@
       "body_part": null
     },
     {
+      "name": "Travis Homer",
+      "position": "RB",
+      "team": "PIT",
+      "status": "Out",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
@@ -1974,6 +2030,13 @@
       "team": "NE",
       "status": "IR",
       "body_part": "Illness"
+    },
+    {
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "team": "JAX",
+      "status": "Questionable",
+      "body_part": "Concussion"
     },
     {
       "name": "Trey Benson",
