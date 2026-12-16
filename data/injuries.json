@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T07:04:18.604Z",
+  "fetched_at": "2026-12-16T19:01:08.874Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -21,13 +21,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Adam Randall",
-      "position": "RB",
-      "team": "BAL",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Adam Thielen",
@@ -75,7 +68,7 @@
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Knee - Meniscus"
     },
     {
@@ -93,13 +86,6 @@
       "body_part": "Toe"
     },
     {
-      "name": "Athan Kaliakmanis",
-      "position": "QB",
-      "team": "WAS",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
@@ -110,7 +96,7 @@
       "name": "Beaux Collins",
       "position": "WR",
       "team": "ATL",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Concussion"
     },
     {
@@ -142,13 +128,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Brandin Cooks",
-      "position": "WR",
-      "team": "SF",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Brashard Smith",
       "position": "RB",
       "team": "KC",
@@ -168,20 +147,6 @@
       "team": "LAC",
       "status": "IR",
       "body_part": "Hamstring"
-    },
-    {
-      "name": "Brennan Presley",
-      "position": "WR",
-      "team": "LAR",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Brevin Jordan",
-      "position": "TE",
-      "team": "HOU",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Brian Robinson Jr.",
@@ -212,11 +177,11 @@
       "body_part": "Achilles"
     },
     {
-      "name": "Bryce Lance",
-      "position": "WR",
-      "team": "NO",
-      "status": "Out",
-      "body_part": "Coach's Decision"
+      "name": "Bucky Irving",
+      "position": "RB",
+      "team": "TB",
+      "status": "Questionable",
+      "body_part": "Ankle"
     },
     {
       "name": "Caleb Douglas",
@@ -243,7 +208,7 @@
       "name": "Carson Beck",
       "position": "QB",
       "team": "ARI",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Back"
     },
     {
@@ -252,27 +217,6 @@
       "team": "IND",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Carson Wentz",
-      "position": "QB",
-      "team": "MIN",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Carter Runyon",
-      "position": "TE",
-      "team": "LV",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Case Keenum",
-      "position": "QB",
-      "team": "CHI",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Caullin Lacy",
@@ -324,25 +268,11 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Chris Godwin Jr.",
-      "position": "WR",
-      "team": "TB",
-      "status": "Out",
-      "body_part": "Shoulder"
-    },
-    {
       "name": "Chris Oladokun",
       "position": "QB",
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Chris Thompson",
@@ -364,13 +294,6 @@
       "team": "NO",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "CJ Williams",
-      "position": "WR",
-      "team": "JAX",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Cole Burgess",
@@ -422,13 +345,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "D'Andre Swift",
-      "position": "RB",
-      "team": "CHI",
-      "status": "Out",
-      "body_part": "Knee"
-    },
-    {
       "name": "Da'Quan Felton",
       "position": "WR",
       "team": null,
@@ -439,15 +355,8 @@
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Shoulder"
-    },
-    {
-      "name": "Dallen Bentley",
-      "position": "TE",
-      "team": "DEN",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Dan Chisena",
@@ -502,7 +411,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Knee"
     },
     {
@@ -558,7 +467,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Abdomen"
     },
     {
@@ -586,7 +495,7 @@
       "name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Concussion"
     },
     {
@@ -625,13 +534,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Dillon Bell",
-      "position": "WR",
-      "team": "CLE",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "DJ Turner",
       "position": "WR",
       "team": null,
@@ -653,13 +555,6 @@
       "body_part": null
     },
     {
-      "name": "Dont'e Thornton Jr.",
-      "position": "WR",
-      "team": "LV",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Dontayvion Wicks",
       "position": "WR",
       "team": "PHI",
@@ -672,13 +567,6 @@
       "team": "NE",
       "status": "Out",
       "body_part": "Ankle"
-    },
-    {
-      "name": "Drew Allar",
-      "position": "QB",
-      "team": "PIT",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Drew Lock",
@@ -721,20 +609,6 @@
       "team": "WAS",
       "status": "Out",
       "body_part": "Knee"
-    },
-    {
-      "name": "Easton Stick",
-      "position": "QB",
-      "team": "TB",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Eli Heidenreich",
-      "position": "RB",
-      "team": "PIT",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Elijah Arroyo",
@@ -800,13 +674,6 @@
       "body_part": "Elbow"
     },
     {
-      "name": "Garrett Nussmeier",
-      "position": "QB",
-      "team": "KC",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
@@ -863,13 +730,6 @@
       "body_part": "Achilles"
     },
     {
-      "name": "Harrison Butker",
-      "position": "K",
-      "team": "KC",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Hasise Dubois",
       "position": "WR",
       "team": null,
@@ -882,13 +742,6 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Haynes King",
-      "position": "QB",
-      "team": "CAR",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Irv Smith",
@@ -910,13 +763,6 @@
       "team": "SF",
       "status": "PUP",
       "body_part": "Pectoral"
-    },
-    {
-      "name": "Isaiah Bond",
-      "position": "WR",
-      "team": "CLE",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Isaiah Crowell",
@@ -961,20 +807,6 @@
       "body_part": "Concussion"
     },
     {
-      "name": "Jack Strand",
-      "position": "QB",
-      "team": "ATL",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Jacob Cowing",
-      "position": "WR",
-      "team": "SF",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
@@ -985,7 +817,7 @@
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Ankle"
     },
     {
@@ -1003,18 +835,11 @@
       "body_part": "Knee"
     },
     {
-      "name": "Jake Browning",
-      "position": "QB",
-      "team": "LAC",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Jake Ferguson",
       "position": "TE",
       "team": "DAL",
-      "status": "Out",
-      "body_part": "Knee"
+      "status": "Questionable",
+      "body_part": "Knee - MCL"
     },
     {
       "name": "Jake Tonges",
@@ -1022,13 +847,6 @@
       "team": "SF",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "LAC",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Jalen Brooks",
@@ -1041,7 +859,7 @@
       "name": "Jalen Cropper",
       "position": "WR",
       "team": "NO",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Concussion"
     },
     {
@@ -1082,8 +900,8 @@
     {
       "name": "Jared Wayne",
       "position": "WR",
-      "team": "MIA",
-      "status": "Out",
+      "team": null,
+      "status": "Questionable",
       "body_part": "Quadriceps"
     },
     {
@@ -1150,13 +968,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Jelani Woods",
-      "position": "TE",
-      "team": "NYJ",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Jeremiah Webb",
       "position": "WR",
       "team": null,
@@ -1206,13 +1017,6 @@
       "body_part": "Personal"
     },
     {
-      "name": "Joey Aguilar",
-      "position": "QB",
-      "team": "ARI",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "John Jiles",
       "position": "WR",
       "team": null,
@@ -1237,7 +1041,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Ankle"
     },
     {
@@ -1246,13 +1050,6 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Back"
-    },
-    {
-      "name": "Josh Kelly",
-      "position": "WR",
-      "team": "HOU",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Josh Oliver",
@@ -1290,13 +1087,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Kaden Wetjen",
-      "position": "WR",
-      "team": "PIT",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Kaleb Barker",
       "position": "QB",
       "team": null,
@@ -1307,14 +1097,14 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "team": "DAL",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Toe"
     },
     {
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Hip"
     },
     {
@@ -1370,15 +1160,8 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "status": "Out",
+      "status": "Doubtful",
       "body_part": "Knee - MCL"
-    },
-    {
-      "name": "Kurtis Rourke",
-      "position": "QB",
-      "team": "SF",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Kye Robichaux",
@@ -1386,13 +1169,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Foot"
-    },
-    {
-      "name": "Kyle Williams",
-      "position": "WR",
-      "team": "NE",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Kyron Hudson",
@@ -1486,13 +1262,6 @@
       "body_part": "Ankle"
     },
     {
-      "name": "Malik Benson",
-      "position": "WR",
-      "team": "LV",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Malik Davis",
       "position": "RB",
       "team": "DAL",
@@ -1528,13 +1297,6 @@
       "body_part": "Concussion"
     },
     {
-      "name": "MarShawn Lloyd",
-      "position": "RB",
-      "team": "GB",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Mason Fine",
       "position": "QB",
       "team": null,
@@ -1554,13 +1316,6 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Max Brosmer",
-      "position": "QB",
-      "team": "MIN",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "McCallan Castles",
@@ -1605,13 +1360,6 @@
       "body_part": "Achilles"
     },
     {
-      "name": "Mitch Tinsley",
-      "position": "WR",
-      "team": "CIN",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Mo Alie-Cox",
       "position": "TE",
       "team": "IND",
@@ -1643,15 +1391,8 @@
       "name": "Myles Price",
       "position": "WR",
       "team": "MIN",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Groin"
-    },
-    {
-      "name": "Nick Mullens",
-      "position": "QB",
-      "team": "SEA",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Nikola Kalinic",
@@ -1671,14 +1412,14 @@
       "name": "Ollie Gordon II",
       "position": "RB",
       "team": "MIA",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Ankle"
     },
     {
       "name": "Parker Washington",
       "position": "WR",
       "team": "JAX",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Shoulder - AC Joint"
     },
     {
@@ -1727,7 +1468,7 @@
       "name": "Quinshon Judkins",
       "position": "RB",
       "team": "CLE",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Concussion"
     },
     {
@@ -1748,7 +1489,7 @@
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Illness"
     },
     {
@@ -1780,25 +1521,11 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Robert Henry Jr.",
-      "position": "RB",
-      "team": "WAS",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Robert Woods",
       "position": "WR",
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Sam Ehlinger",
-      "position": "QB",
-      "team": "DEN",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Sergio Bailey II",
@@ -1811,7 +1538,7 @@
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Hamstring"
     },
     {
@@ -1820,13 +1547,6 @@
       "team": "MIA",
       "status": "IR",
       "body_part": "Calf"
-    },
-    {
-      "name": "Shane Buechele",
-      "position": "QB",
-      "team": "IND",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Shane Zylstra",
@@ -1853,8 +1573,8 @@
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
-      "status": "Out",
-      "body_part": "Ribs"
+      "status": "Questionable",
+      "body_part": "Concussion"
     },
     {
       "name": "Sirgeo Hoffman",
@@ -1871,17 +1591,10 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Skyler Bell",
-      "position": "WR",
-      "team": "BUF",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Ribs"
     },
     {
@@ -1934,13 +1647,6 @@
       "body_part": null
     },
     {
-      "name": "Taylen Green",
-      "position": "QB",
-      "team": "CLE",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Teddy Bridgewater",
       "position": "QB",
       "team": null,
@@ -1962,25 +1668,11 @@
       "body_part": "Knee"
     },
     {
-      "name": "Theo Johnson",
-      "position": "TE",
-      "team": "NYG",
-      "status": "Out",
-      "body_part": "Coach's Decision"
-    },
-    {
       "name": "Thomas Yassmin",
       "position": "TE",
       "team": "GB",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Tim Patrick",
-      "position": "WR",
-      "team": "NYJ",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Tip Reiman",
@@ -2021,14 +1713,14 @@
       "name": "Travis Homer",
       "position": "RB",
       "team": "PIT",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Ankle"
     },
     {
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Back"
     },
     {
@@ -2086,13 +1778,6 @@
       "team": "NO",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Ty Simpson",
-      "position": "QB",
-      "team": "LAR",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Tyjae Spears",
@@ -2189,7 +1874,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Hamstring"
     },
     {
@@ -2224,7 +1909,7 @@
       "name": "Zonovan Knight",
       "position": "RB",
       "team": "ARI",
-      "status": "Out",
+      "status": "Questionable",
       "body_part": "Back"
     }
   ]
