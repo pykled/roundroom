@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T12:52:34.826Z",
+  "fetched_at": "2026-12-16T07:04:18.604Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -282,13 +282,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Cedrick Wilson",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "CeeDee Lamb",
       "position": "WR",
       "team": "DAL",
@@ -464,6 +457,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Dan Villari",
+      "position": "TE",
+      "team": "LAR",
+      "status": "Out",
+      "body_part": "Undisclosed"
+    },
+    {
       "name": "Danny Gray",
       "position": "WR",
       "team": null,
@@ -476,6 +476,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Calf"
+    },
+    {
+      "name": "Darius Cooper",
+      "position": "WR",
+      "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Knee"
     },
     {
       "name": "Darnell Mooney",
@@ -803,8 +810,8 @@
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
-      "status": "Out",
-      "body_part": "Knee"
+      "status": "IR",
+      "body_part": "Knee - MCL"
     },
     {
       "name": "Gee Scott",
@@ -1241,13 +1248,6 @@
       "body_part": "Back"
     },
     {
-      "name": "Josh Kattus",
-      "position": "TE",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
-    },
-    {
       "name": "Josh Kelly",
       "position": "WR",
       "team": "HOU",
@@ -1323,6 +1323,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Illness"
+    },
+    {
+      "name": "Keleki Latu",
+      "position": "TE",
+      "team": "BUF",
+      "status": "Questionable",
+      "body_part": "Thumb"
     },
     {
       "name": "Kelly Bryant",
@@ -1731,6 +1738,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "team": "SEA",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
@@ -1881,8 +1895,8 @@
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "status": "Out",
-      "body_part": "Knee"
+      "status": "IR",
+      "body_part": "Knee - ACL"
     },
     {
       "name": "Stone Smartt",
@@ -1953,13 +1967,6 @@
       "team": "NYG",
       "status": "Out",
       "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Theo Wease Jr.",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Groin"
     },
     {
       "name": "Thomas Yassmin",
