@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T16:45:00.234Z",
+  "fetched_at": "2026-12-17T22:19:39.464Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -86,13 +86,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Ashton Dulin",
-      "position": "WR",
-      "team": "IND",
-      "status": "Questionable",
-      "body_part": "Toe"
-    },
-    {
       "name": "Barion Brown",
       "position": "WR",
       "team": "NO",
@@ -140,6 +133,13 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Questionable",
+      "body_part": "Undisclosed"
     },
     {
       "name": "Brashard Smith",
@@ -203,13 +203,6 @@
       "team": "TB",
       "status": "Questionable",
       "body_part": "Ankle"
-    },
-    {
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Quadriceps"
     },
     {
       "name": "Caleb Lohner",
@@ -390,7 +383,7 @@
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -425,7 +418,7 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -446,7 +439,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable",
+      "status": "Doubtful",
       "body_part": "Knee"
     },
     {
@@ -497,6 +490,13 @@
       "team": "SF",
       "status": "Questionable",
       "body_part": "Shoulder"
+    },
+    {
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Ankle"
     },
     {
       "name": "Demond Claiborne",
@@ -821,6 +821,13 @@
       "body_part": null
     },
     {
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "J'Mon Moore",
       "position": "WR",
       "team": null,
@@ -1052,6 +1059,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Joe Burrow",
+      "position": "QB",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Ribs"
+    },
+    {
       "name": "Joe Forson",
       "position": "WR",
       "team": "KC",
@@ -1167,7 +1181,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Thumb"
     },
     {
@@ -1479,25 +1493,11 @@
       "body_part": "Ankle"
     },
     {
-      "name": "Parker Washington",
-      "position": "WR",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Shoulder - AC Joint"
-    },
-    {
       "name": "Parris Campbell",
       "position": "WR",
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Patrick Mahomes",
-      "position": "QB",
-      "team": "KC",
-      "status": "Questionable",
-      "body_part": "Hamstring"
     },
     {
       "name": "Patrick Taylor",
@@ -1535,13 +1535,6 @@
       "body_part": "Concussion"
     },
     {
-      "name": "Rachaad White",
-      "position": "RB",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Illness"
-    },
-    {
       "name": "Ray-Ray McCloud",
       "position": "WR",
       "team": null,
@@ -1554,6 +1547,20 @@
       "team": null,
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "Reggie Gilliam",
+      "position": "RB",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "position": "RB",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Knee"
     },
     {
       "name": "Ricky Pearsall",
@@ -1577,18 +1584,18 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Hip"
+    },
+    {
       "name": "Sergio Bailey II",
       "position": "WR",
       "team": null,
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Seth McGowan",
-      "position": "RB",
-      "team": "IND",
-      "status": "Questionable",
-      "body_part": "Hamstring"
     },
     {
       "name": "Seydou Traore",
@@ -1757,13 +1764,6 @@
       "team": "NE",
       "status": "Questionable",
       "body_part": "Ribs"
-    },
-    {
-      "name": "Tony Pollard",
-      "position": "RB",
-      "team": "TEN",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Tra Barnett",
@@ -1965,6 +1965,20 @@
       "name": "Xavier Weaver",
       "position": "WR",
       "team": null,
+      "status": "Questionable",
+      "body_part": "Hamstring"
+    },
+    {
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
+      "name": "Zachariah Branch",
+      "position": "WR",
+      "team": "ATL",
       "status": "Questionable",
       "body_part": "Hamstring"
     },
