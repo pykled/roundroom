@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T16:24:23.730Z",
+  "fetched_at": "2026-12-18T20:39:46.005Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -44,13 +44,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Alvin Kamara",
-      "position": "RB",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Illness"
-    },
-    {
       "name": "Andre Baccellia",
       "position": "WR",
       "team": null,
@@ -93,13 +86,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Beaux Collins",
-      "position": "WR",
-      "team": "ATL",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Ben Skowronek",
       "position": "WR",
       "team": "PIT",
@@ -140,13 +126,6 @@
       "team": "SF",
       "status": "Out",
       "body_part": "Coach's Decision"
-    },
-    {
-      "name": "Brandon Aiyuk",
-      "position": "WR",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Undisclosed"
     },
     {
       "name": "Brashard Smith",
@@ -208,7 +187,7 @@
       "name": "Bucky Irving",
       "position": "RB",
       "team": "TB",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -252,13 +231,6 @@
       "team": "NYG",
       "status": "Out",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Charlie Smyth",
-      "position": "K",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Hip"
     },
     {
       "name": "Chase Roberts",
@@ -565,7 +537,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -621,7 +593,7 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "team": "IND",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -691,7 +663,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Wrist"
     },
     {
@@ -1031,6 +1003,13 @@
       "body_part": "Neck"
     },
     {
+      "name": "Jaydn Ott",
+      "position": "RB",
+      "team": "KC",
+      "status": "Questionable",
+      "body_part": "Illness"
+    },
+    {
       "name": "Jaylin Lane",
       "position": "WR",
       "team": "WAS",
@@ -1085,13 +1064,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Joe Burrow",
-      "position": "QB",
-      "team": "CIN",
-      "status": "Questionable",
-      "body_part": "Ribs"
     },
     {
       "name": "Joe Forson",
@@ -1265,13 +1237,6 @@
       "name": "Kye Robichaux",
       "position": "RB",
       "team": null,
-      "status": "Questionable",
-      "body_part": "Foot"
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team": "ATL",
       "status": "Questionable",
       "body_part": "Foot"
     },
@@ -1486,13 +1451,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Myles Price",
-      "position": "WR",
-      "team": "MIN",
-      "status": "Questionable",
-      "body_part": "Groin"
-    },
-    {
       "name": "Nikola Kalinic",
       "position": "TE",
       "team": "CHI",
@@ -1552,7 +1510,7 @@
       "name": "Quinshon Judkins",
       "position": "RB",
       "team": "CLE",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
@@ -1958,7 +1916,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -1997,13 +1955,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Zachariah Branch",
-      "position": "WR",
-      "team": "ATL",
-      "status": "Questionable",
-      "body_part": "Hamstring"
-    },
-    {
       "name": "Zack Moss",
       "position": "RB",
       "team": null,
@@ -2016,13 +1967,6 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Wrist"
-    },
-    {
-      "name": "Zay Flowers",
-      "position": "WR",
-      "team": "BAL",
-      "status": "Questionable",
-      "body_part": "Foot"
     },
     {
       "name": "Zonovan Knight",
