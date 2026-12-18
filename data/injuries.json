@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T22:19:39.464Z",
+  "fetched_at": "2026-12-18T01:35:53.383Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -30,13 +30,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Adonai Mitchell",
-      "position": "WR",
-      "team": "NYJ",
-      "status": "Questionable",
-      "body_part": "Hip"
-    },
-    {
       "name": "Alec Pierce",
       "position": "WR",
       "team": "IND",
@@ -49,6 +42,13 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "team": "NO",
+      "status": "Questionable",
+      "body_part": "Illness"
     },
     {
       "name": "Andre Baccellia",
@@ -133,6 +133,13 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Brandin Cooks",
+      "position": "WR",
+      "team": "SF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Brandon Aiyuk",
@@ -352,6 +359,13 @@
       "body_part": "Knee"
     },
     {
+      "name": "Connor Heyward",
+      "position": "RB",
+      "team": "LV",
+      "status": "Questionable",
+      "body_part": "Illness"
+    },
+    {
       "name": "Connor Hulstein",
       "position": "TE",
       "team": null,
@@ -485,11 +499,11 @@
       "body_part": "Hand"
     },
     {
-      "name": "Deebo Samuel Sr.",
+      "name": "DeAndre Carter",
       "position": "WR",
-      "team": "SF",
+      "team": "DET",
       "status": "Questionable",
-      "body_part": "Shoulder"
+      "body_part": "Abdomen"
     },
     {
       "name": "DeMario Douglas",
@@ -800,13 +814,6 @@
       "body_part": "Ankle"
     },
     {
-      "name": "Irvin Charles",
-      "position": "WR",
-      "team": "SEA",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Isaac Guerendo",
       "position": "RB",
       "team": "SF",
@@ -863,6 +870,13 @@
       "body_part": "Concussion"
     },
     {
+      "name": "Jacob Cowing",
+      "position": "WR",
+      "team": "SF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Jadarian Price",
       "position": "RB",
       "team": "SEA",
@@ -889,6 +903,13 @@
       "team": "SEA",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Jake Browning",
+      "position": "QB",
+      "team": "LAC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Jake Ferguson",
@@ -1227,11 +1248,11 @@
       "body_part": "Knee - MCL"
     },
     {
-      "name": "Konata Mumpfield",
-      "position": "WR",
-      "team": "LAR",
-      "status": "Questionable",
-      "body_part": "Chest"
+      "name": "Kurtis Rourke",
+      "position": "QB",
+      "team": "SF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Kye Robichaux",
@@ -1246,13 +1267,6 @@
       "team": "ATL",
       "status": "Questionable",
       "body_part": "Foot"
-    },
-    {
-      "name": "Kyren Williams",
-      "position": "RB",
-      "team": "LAR",
-      "status": "Questionable",
-      "body_part": "Toe"
     },
     {
       "name": "Kyron Hudson",
@@ -1428,13 +1442,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Leg"
-    },
-    {
-      "name": "Mike Evans",
-      "position": "WR",
-      "team": "SF",
-      "status": "Questionable",
-      "body_part": "Achilles"
     },
     {
       "name": "Mo Alie-Cox",
@@ -1783,7 +1790,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Back"
     },
     {
