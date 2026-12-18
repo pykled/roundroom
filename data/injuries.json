@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T01:35:53.383Z",
+  "fetched_at": "2026-12-18T08:32:42.697Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -504,6 +504,13 @@
       "team": "DET",
       "status": "Questionable",
       "body_part": "Abdomen"
+    },
+    {
+      "name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "team": "SF",
+      "status": "Questionable",
+      "body_part": "Shoulder"
     },
     {
       "name": "DeMario Douglas",
@@ -1442,6 +1449,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Leg"
+    },
+    {
+      "name": "Mike Evans",
+      "position": "WR",
+      "team": "SF",
+      "status": "Out",
+      "body_part": "Achilles"
     },
     {
       "name": "Mo Alie-Cox",
