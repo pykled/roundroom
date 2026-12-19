@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:38:38.606Z",
+  "fetched_at": "2026-12-19T23:14:06.264Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -138,13 +138,6 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "IR",
-      "body_part": "Hamstring"
-    },
-    {
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "team": "ATL",
       "status": "IR",
       "body_part": "Hamstring"
     },
@@ -294,6 +287,13 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Cole Payton",
+      "position": "QB",
+      "team": "PHI",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Cole Turner",
@@ -446,7 +446,7 @@
       "name": "DeAndre Carter",
       "position": "WR",
       "team": "DET",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Abdomen"
     },
     {
@@ -509,7 +509,7 @@
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Knee"
     },
     {
@@ -600,7 +600,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Knee"
     },
     {
@@ -635,7 +635,7 @@
       "name": "Feleipe Franks",
       "position": "TE",
       "team": "CAR",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Wrist"
     },
     {
@@ -740,8 +740,8 @@
       "name": "Hayden Large",
       "position": "TE",
       "team": "CHI",
-      "status": "IR",
-      "body_part": "Undisclosed"
+      "status": "Questionable",
+      "body_part": "Abdomen"
     },
     {
       "name": "Irv Smith",
@@ -863,13 +863,6 @@
       "body_part": "Wrist"
     },
     {
-      "name": "Jalen Cropper",
-      "position": "WR",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Jalen Hurts",
       "position": "QB",
       "team": "PHI",
@@ -945,13 +938,6 @@
       "team": "GB",
       "status": "IR",
       "body_part": "Neck"
-    },
-    {
-      "name": "Jaydn Ott",
-      "position": "RB",
-      "team": "KC",
-      "status": "Questionable",
-      "body_part": "Illness"
     },
     {
       "name": "Jaylin Lane",
@@ -1269,6 +1255,13 @@
       "body_part": "Knee - ACL"
     },
     {
+      "name": "Malik Willis",
+      "position": "QB",
+      "team": "MIA",
+      "status": "Questionable",
+      "body_part": "Groin"
+    },
+    {
       "name": "Mario Williams",
       "position": "WR",
       "team": null,
@@ -1374,6 +1367,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Nick Mullens",
+      "position": "QB",
+      "team": "SEA",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Nikola Kalinic",
       "position": "TE",
       "team": "CHI",
@@ -1449,20 +1449,6 @@
       "team": null,
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Reggie Gilliam",
-      "position": "RB",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
-      "name": "Rhamondre Stevenson",
-      "position": "RB",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Ricky Pearsall",
@@ -1769,7 +1755,7 @@
       "name": "Tyler Loop",
       "position": "K",
       "team": "BAL",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Groin"
     },
     {
@@ -1848,13 +1834,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Hamstring"
-    },
-    {
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "team": "SEA",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Zack Moss",
