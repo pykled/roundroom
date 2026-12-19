@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T20:39:46.005Z",
+  "fetched_at": "2026-12-19T01:27:18.162Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -107,13 +107,6 @@
       "body_part": null
     },
     {
-      "name": "Bhayshul Tuten",
-      "position": "RB",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Blake Grupe",
       "position": "K",
       "team": "LAR",
@@ -168,13 +161,6 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Brock Bowers",
-      "position": "TE",
-      "team": "LV",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Bryce Ford-Wheaton",
@@ -317,25 +303,11 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Colson Yankoff",
-      "position": "TE",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Neck"
-    },
-    {
       "name": "Colston Loveland",
       "position": "TE",
       "team": "CHI",
       "status": "Out",
       "body_part": "Knee"
-    },
-    {
-      "name": "Connor Heyward",
-      "position": "RB",
-      "team": "LV",
-      "status": "Questionable",
-      "body_part": "Illness"
     },
     {
       "name": "Connor Hulstein",
@@ -411,7 +383,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -744,13 +716,6 @@
       "body_part": "Shoulder"
     },
     {
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Greg Zuerlein",
       "position": "K",
       "team": null,
@@ -763,13 +728,6 @@
       "team": "NYG",
       "status": "IR",
       "body_part": "Achilles"
-    },
-    {
-      "name": "Harold Fannin Jr.",
-      "position": "TE",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Groin"
     },
     {
       "name": "Hasise Dubois",
@@ -810,7 +768,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -861,13 +819,6 @@
       "team": "SEA",
       "status": "IR",
       "body_part": "Knee - ACL"
-    },
-    {
-      "name": "Jahmyr Gibbs",
-      "position": "RB",
-      "team": "DET",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Jake Bentley",
@@ -924,13 +875,6 @@
       "team": "PHI",
       "status": "IR",
       "body_part": "Calf"
-    },
-    {
-      "name": "Jalen Nailor",
-      "position": "WR",
-      "team": "LV",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Jalen Royals",
@@ -1101,25 +1045,11 @@
       "body_part": "Knee"
     },
     {
-      "name": "Jonathan Mingo",
-      "position": "WR",
-      "team": "DAL",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Jordan Whittington",
       "position": "WR",
       "team": "LAR",
       "status": "IR",
       "body_part": "Back"
-    },
-    {
-      "name": "Josh Jacobs",
-      "position": "RB",
-      "team": "GB",
-      "status": "Questionable",
-      "body_part": "Finger"
     },
     {
       "name": "Josh Oliver",
@@ -1356,7 +1286,7 @@
       "name": "Marlin Klein",
       "position": "TE",
       "team": "HOU",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
@@ -1601,7 +1531,7 @@
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
@@ -1654,13 +1584,6 @@
       "body_part": "Illness"
     },
     {
-      "name": "Tank Dell",
-      "position": "WR",
-      "team": "HOU",
-      "status": "Questionable",
-      "body_part": "Shoulder"
-    },
-    {
       "name": "Tanner Conner",
       "position": "TE",
       "team": "NE",
@@ -1687,6 +1610,13 @@
       "team": null,
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "Teagan Quitoriano",
+      "position": "TE",
+      "team": "ARI",
+      "status": "Questionable",
+      "body_part": "Hamstring"
     },
     {
       "name": "Teddy Bridgewater",
@@ -1906,32 +1836,11 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Will Kacmarek",
-      "position": "TE",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
       "status": "Out",
       "body_part": "Hamstring"
-    },
-    {
-      "name": "Xavier Gipson",
-      "position": "WR",
-      "team": "NYG",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "position": "WR",
-      "team": "HOU",
-      "status": "Questionable",
-      "body_part": "Hip"
     },
     {
       "name": "Xavier Legette",
@@ -1967,13 +1876,6 @@
       "team": "CHI",
       "status": "IR",
       "body_part": "Wrist"
-    },
-    {
-      "name": "Zonovan Knight",
-      "position": "RB",
-      "team": "ARI",
-      "status": "Questionable",
-      "body_part": "Back"
     }
   ]
 }
