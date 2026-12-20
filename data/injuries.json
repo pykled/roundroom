@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T23:14:06.264Z",
+  "fetched_at": "2026-12-20T05:25:01.084Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -196,6 +196,13 @@
       "team": "IND",
       "status": "IR",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Case Keenum",
+      "position": "QB",
+      "team": "CHI",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Caullin Lacy",
@@ -506,6 +513,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Back"
+    },
+    {
       "name": "Devontez Walker",
       "position": "WR",
       "team": "BAL",
@@ -735,13 +749,6 @@
       "team": null,
       "status": "NA",
       "body_part": null
-    },
-    {
-      "name": "Hayden Large",
-      "position": "TE",
-      "team": "CHI",
-      "status": "Questionable",
-      "body_part": "Abdomen"
     },
     {
       "name": "Irv Smith",
@@ -1001,6 +1008,13 @@
       "team": "KC",
       "status": "NA",
       "body_part": null
+    },
+    {
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Ankle"
     },
     {
       "name": "Joe Royer",
@@ -1472,11 +1486,25 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Salvon Ahmed",
+      "position": "RB",
+      "team": "CHI",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Samaje Perine",
       "position": "RB",
       "team": "CIN",
       "status": "Questionable",
       "body_part": "Hip"
+    },
+    {
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Out",
+      "body_part": "Shoulder"
     },
     {
       "name": "Sergio Bailey II",
@@ -1526,6 +1554,13 @@
       "team": "BAL",
       "status": "IR",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Skyler Bell",
+      "position": "WR",
+      "team": "BUF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Skyy Moore",
@@ -1822,6 +1857,13 @@
       "body_part": "Hamstring"
     },
     {
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Oblique"
+    },
+    {
       "name": "Xavier Legette",
       "position": "WR",
       "team": "CAR",
@@ -1834,6 +1876,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Hamstring"
+    },
+    {
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "status": "Out",
+      "body_part": "Concussion"
     },
     {
       "name": "Zack Moss",
