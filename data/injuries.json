@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T15:53:28.940Z",
+  "fetched_at": "2026-12-21T23:09:36.759Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -695,6 +695,13 @@
       "body_part": "Knee"
     },
     {
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WAS",
+      "status": "IR",
+      "body_part": "Hamstring"
+    },
+    {
       "name": "DT Sheffield",
       "position": "WR",
       "team": null,
@@ -1335,8 +1342,8 @@
       "name": "Kameron Johnson",
       "position": "WR",
       "team": "TB",
-      "status": "Questionable",
-      "body_part": "Leg"
+      "status": "Out",
+      "body_part": "Ankle"
     },
     {
       "name": "Kayshon Boutte",
@@ -1566,7 +1573,7 @@
       "name": "Mason Rudolph",
       "position": "QB",
       "team": "PIT",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -2057,6 +2064,13 @@
       "position": "RB",
       "team": "ATL",
       "status": "IR",
+      "body_part": "Undisclosed"
+    },
+    {
+      "name": "Treylon Burks",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Doubtful",
       "body_part": "Undisclosed"
     },
     {
