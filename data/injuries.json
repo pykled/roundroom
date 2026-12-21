@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:44:01.369Z",
+  "fetched_at": "2026-12-21T05:58:07.272Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -49,6 +49,13 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "team": "DET",
+      "status": "Out",
+      "body_part": "Ribs"
     },
     {
       "name": "Andre Baccellia",
@@ -1171,6 +1178,13 @@
       "body_part": "Foot"
     },
     {
+      "name": "Jeshaun Jones",
+      "position": "WR",
+      "team": "MIN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Jimmy Holiday",
       "position": "WR",
       "team": "KC",
@@ -1549,6 +1563,13 @@
       "body_part": null
     },
     {
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT",
+      "status": "Questionable",
+      "body_part": "Hamstring"
+    },
+    {
       "name": "Mason Tipton",
       "position": "WR",
       "team": "NO",
@@ -1561,6 +1582,13 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Max Brosmer",
+      "position": "QB",
+      "team": "MIN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "McCallan Castles",
@@ -1862,13 +1890,6 @@
       "team": "NO",
       "status": "Out",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "T.J. Hockenson",
-      "position": "TE",
-      "team": "MIN",
-      "status": "Questionable",
-      "body_part": "Illness"
     },
     {
       "name": "Tanner Arkin",
