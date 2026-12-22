@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T23:09:36.759Z",
+  "fetched_at": "2026-12-22T06:53:31.314Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -555,13 +555,6 @@
       "body_part": "Shoulder"
     },
     {
-      "name": "DeMario Douglas",
-      "position": "WR",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Demond Claiborne",
       "position": "RB",
       "team": "MIN",
@@ -751,6 +744,13 @@
       "body_part": "Coach's Decision"
     },
     {
+      "name": "Eli Stowers",
+      "position": "TE",
+      "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Elijah Arroyo",
       "position": "TE",
       "team": "SEA",
@@ -821,6 +821,13 @@
       "body_part": "Elbow"
     },
     {
+      "name": "Garrett Nussmeier",
+      "position": "QB",
+      "team": "KC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
@@ -875,6 +882,13 @@
       "team": "NYG",
       "status": "IR",
       "body_part": "Achilles"
+    },
+    {
+      "name": "Harrison Butker",
+      "position": "K",
+      "team": "KC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Hasise Dubois",
@@ -1766,6 +1780,13 @@
       "body_part": null
     },
     {
+      "name": "Reggie Gilliam",
+      "position": "RB",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Wrist"
+    },
+    {
       "name": "Ricky Pearsall",
       "position": "WR",
       "team": "SF",
@@ -1899,6 +1920,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Abdomen"
+    },
+    {
       "name": "Tanner Arkin",
       "position": "TE",
       "team": "GB",
@@ -2002,13 +2030,6 @@
       "team": "DET",
       "status": "IR",
       "body_part": "Knee - MCL"
-    },
-    {
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Ribs"
     },
     {
       "name": "Tra Barnett",
@@ -2198,6 +2219,13 @@
       "team": "PHI",
       "status": "Questionable",
       "body_part": "Oblique"
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Hip"
     },
     {
       "name": "Xavier Legette",
