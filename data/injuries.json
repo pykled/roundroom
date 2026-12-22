@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T15:59:32.233Z",
+  "fetched_at": "2026-12-22T21:36:23.957Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -154,6 +154,13 @@
       "team": "SF",
       "status": "Out",
       "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Questionable",
+      "body_part": "Lower Body"
     },
     {
       "name": "Brashard Smith",
@@ -1220,6 +1227,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Joe Burrow",
+      "position": "QB",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Undisclosed"
+    },
+    {
       "name": "Joe Forson",
       "position": "WR",
       "team": "KC",
@@ -1764,6 +1778,13 @@
       "team": "CLE",
       "status": "Out",
       "body_part": "Concussion"
+    },
+    {
+      "name": "Rashod Bateman",
+      "position": "WR",
+      "team": "BAL",
+      "status": "NA",
+      "body_part": "Personal"
     },
     {
       "name": "Ray-Ray McCloud",
