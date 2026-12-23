@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T21:36:23.957Z",
+  "fetched_at": "2026-12-23T02:39:42.087Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -21,6 +21,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Aaron Jones Sr.",
+      "position": "RB",
+      "team": "MIN",
+      "status": "Questionable",
+      "body_part": "Knee"
     },
     {
       "name": "Adam Randall",
@@ -84,6 +91,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Ankle"
+    },
+    {
+      "name": "Antonio Williams",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Questionable",
+      "body_part": "Knee"
     },
     {
       "name": "Arian Smith",
@@ -359,6 +373,13 @@
       "body_part": "Knee - Meniscus"
     },
     {
+      "name": "Christian Watson",
+      "position": "WR",
+      "team": "GB",
+      "status": "Questionable",
+      "body_part": "Quadriceps"
+    },
+    {
       "name": "CJ Donaldson",
       "position": "RB",
       "team": "NO",
@@ -371,6 +392,13 @@
       "team": "JAX",
       "status": "Out",
       "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Colbie Young",
+      "position": "WR",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Ribs"
     },
     {
       "name": "Cole Burgess",
@@ -1099,13 +1127,6 @@
       "team": "ARI",
       "status": "IR",
       "body_part": "Foot"
-    },
-    {
-      "name": "Jared Wayne",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Quadriceps"
     },
     {
       "name": "Jared Wiley",
@@ -1850,6 +1871,13 @@
       "body_part": "Coach's Decision"
     },
     {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Hip"
+    },
+    {
       "name": "Saquon Barkley",
       "position": "RB",
       "team": "PHI",
@@ -1927,6 +1955,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
@@ -1939,6 +1974,13 @@
       "team": "NO",
       "status": "Out",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "T.J. Hockenson",
+      "position": "TE",
+      "team": "MIN",
+      "status": "Questionable",
+      "body_part": "Chest"
     },
     {
       "name": "Tank Dell",
@@ -1993,7 +2035,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Hamstring"
     },
     {
