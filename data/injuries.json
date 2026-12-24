@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T17:22:41.410Z",
+  "fetched_at": "2026-12-24T23:07:45.815Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -21,13 +21,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Aaron Jones Sr.",
-      "position": "RB",
-      "team": "MIN",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Adam Thielen",
@@ -72,25 +65,11 @@
       "body_part": "Leg"
     },
     {
-      "name": "Anthony Gould",
-      "position": "WR",
-      "team": "IND",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Anthony Torres",
       "position": "TE",
       "team": null,
       "status": "Questionable",
       "body_part": "Ankle"
-    },
-    {
-      "name": "Antonio Williams",
-      "position": "WR",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Arian Smith",
@@ -191,13 +170,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Brock Bowers",
-      "position": "TE",
-      "team": "LV",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Bryce Ford-Wheaton",
       "position": "WR",
       "team": null,
@@ -282,13 +254,6 @@
       "body_part": "Shoulder"
     },
     {
-      "name": "Chris Boswell",
-      "position": "K",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Back"
-    },
-    {
       "name": "Chris Brazzell II",
       "position": "WR",
       "team": "CAR",
@@ -303,18 +268,18 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Chris Manhertz",
+      "position": "TE",
+      "team": "NYG",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Chris Oladokun",
       "position": "QB",
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Neck"
     },
     {
       "name": "Chris Thompson",
@@ -329,13 +294,6 @@
       "team": "SF",
       "status": "IR",
       "body_part": "Knee - Meniscus"
-    },
-    {
-      "name": "Christian Watson",
-      "position": "WR",
-      "team": "GB",
-      "status": "Questionable",
-      "body_part": "Quadriceps"
     },
     {
       "name": "CJ Donaldson",
@@ -471,13 +429,6 @@
       "body_part": "Foot"
     },
     {
-      "name": "David Njoku",
-      "position": "TE",
-      "team": "LAC",
-      "status": "Questionable",
-      "body_part": "Foot"
-    },
-    {
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
@@ -518,13 +469,6 @@
       "team": "SF",
       "status": "Questionable",
       "body_part": "Shoulder"
-    },
-    {
-      "name": "DeMario Douglas",
-      "position": "WR",
-      "team": "NE",
-      "status": "Questionable",
-      "body_part": "Achilles"
     },
     {
       "name": "Demond Claiborne",
@@ -905,6 +849,13 @@
       "body_part": "Wrist"
     },
     {
+      "name": "Jalen Coker",
+      "position": "WR",
+      "team": "CAR",
+      "status": "Questionable",
+      "body_part": "Quadriceps"
+    },
+    {
       "name": "Jalen Hurts",
       "position": "QB",
       "team": "PHI",
@@ -1020,7 +971,7 @@
       "name": "Jeremiyah Love",
       "position": "RB",
       "team": "ARI",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Ankle"
     },
     {
@@ -1048,13 +999,6 @@
       "name": "Jimmy Kibble",
       "position": "WR",
       "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
-    },
-    {
-      "name": "Joe Burrow",
-      "position": "QB",
-      "team": "CIN",
       "status": "Questionable",
       "body_part": "Undisclosed"
     },
@@ -1108,25 +1052,11 @@
       "body_part": "Back"
     },
     {
-      "name": "Jordyn Tyson",
-      "position": "WR",
-      "team": "NO",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Josh Cuevas",
       "position": "TE",
       "team": "BAL",
       "status": "Questionable",
       "body_part": "Concussion"
-    },
-    {
-      "name": "Josh Jacobs",
-      "position": "RB",
-      "team": "GB",
-      "status": "Questionable",
-      "body_part": "Illness"
     },
     {
       "name": "Josh Oliver",
@@ -1202,7 +1132,7 @@
       "name": "Keleki Latu",
       "position": "TE",
       "team": "BUF",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Thumb"
     },
     {
@@ -1507,13 +1437,6 @@
       "body_part": "Quadriceps"
     },
     {
-      "name": "Olamide Zaccheaus",
-      "position": "WR",
-      "team": "ATL",
-      "status": "Questionable",
-      "body_part": "Illness"
-    },
-    {
       "name": "Ollie Gordon II",
       "position": "RB",
       "team": "MIA",
@@ -1633,13 +1556,6 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "status": "Questionable",
-      "body_part": "Hip"
-    },
-    {
       "name": "Saquon Barkley",
       "position": "RB",
       "team": "PHI",
@@ -1694,13 +1610,6 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Stefon Diggs",
-      "position": "WR",
-      "team": "WAS",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Stephen Carlson",
@@ -1843,13 +1752,6 @@
       "body_part": "Illness"
     },
     {
-      "name": "Trevor Lawrence",
-      "position": "QB",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Trey Benson",
       "position": "RB",
       "team": "ARI",
@@ -1874,8 +1776,8 @@
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "status": "Doubtful",
-      "body_part": "Undisclosed"
+      "status": "Out",
+      "body_part": "Quadriceps"
     },
     {
       "name": "Treyvhon Saunders",
@@ -2007,7 +1909,7 @@
       "name": "Zach Charbonnet",
       "position": "RB",
       "team": "SEA",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
