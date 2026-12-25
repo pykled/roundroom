@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T15:51:56.170Z",
+  "fetched_at": "2026-12-25T21:24:00.391Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -117,7 +117,7 @@
       "name": "Bijan Robinson",
       "position": "RB",
       "team": "ATL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -180,7 +180,7 @@
       "name": "Bucky Irving",
       "position": "RB",
       "team": "TB",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Personal"
     },
     {
@@ -208,7 +208,7 @@
       "name": "Carnell Tate",
       "position": "WR",
       "team": "TEN",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -217,6 +217,13 @@
       "team": "IND",
       "status": "IR",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Case Keenum",
+      "position": "QB",
+      "team": "CHI",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Charlie Jones",
@@ -352,6 +359,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Dallen Bentley",
+      "position": "TE",
+      "team": "DEN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Dan Chisena",
       "position": "WR",
       "team": null,
@@ -460,7 +474,7 @@
       "name": "Deebo Samuel Sr.",
       "position": "WR",
       "team": "SF",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -544,7 +558,7 @@
       "name": "Drake London",
       "position": "WR",
       "team": "ATL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Concussion"
     },
     {
@@ -1052,13 +1066,6 @@
       "body_part": "Back"
     },
     {
-      "name": "Josh Cuevas",
-      "position": "TE",
-      "team": "BAL",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Josh Oliver",
       "position": "TE",
       "team": "MIN",
@@ -1101,6 +1108,13 @@
       "body_part": null
     },
     {
+      "name": "Kaleb Johnson",
+      "position": "RB",
+      "team": "GB",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Kameron Johnson",
       "position": "WR",
       "team": "TB",
@@ -1108,17 +1122,10 @@
       "body_part": "Ankle"
     },
     {
-      "name": "KC Concepcion Jr.",
-      "position": "WR",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Knee"
-    },
-    {
       "name": "Kedon Slovis",
       "position": "QB",
       "team": "ARI",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Abdomen"
     },
     {
@@ -1185,11 +1192,11 @@
       "body_part": "Foot"
     },
     {
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team": "ATL",
-      "status": "Questionable",
-      "body_part": "Foot"
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "team": "CHI",
+      "status": "Out",
+      "body_part": "Knee"
     },
     {
       "name": "Kyron Hudson",
@@ -1281,13 +1288,6 @@
       "team": "GB",
       "status": "PUP",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Malachi Corley",
-      "position": "WR",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Quadriceps"
     },
     {
       "name": "Malik Davis",
@@ -1391,7 +1391,7 @@
       "name": "Mike Evans",
       "position": "WR",
       "team": "SF",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Achilles"
     },
     {
@@ -1493,13 +1493,6 @@
       "body_part": "Hip"
     },
     {
-      "name": "Quinshon Judkins",
-      "position": "RB",
-      "team": "CLE",
-      "status": "Questionable",
-      "body_part": "Concussion"
-    },
-    {
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
@@ -1556,6 +1549,20 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Salvon Ahmed",
+      "position": "RB",
+      "team": "CHI",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Sam Ehlinger",
+      "position": "QB",
+      "team": "DEN",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Saquon Barkley",
       "position": "RB",
       "team": "PHI",
@@ -1603,6 +1610,13 @@
       "team": "BAL",
       "status": "IR",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Skyler Bell",
+      "position": "WR",
+      "team": "BUF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Squirrel White",
