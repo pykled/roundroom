@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T21:24:00.391Z",
+  "fetched_at": "2026-12-26T02:27:50.210Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -107,13 +107,6 @@
       "body_part": null
     },
     {
-      "name": "Bhayshul Tuten",
-      "position": "RB",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Ankle"
-    },
-    {
       "name": "Bijan Robinson",
       "position": "RB",
       "team": "ATL",
@@ -154,6 +147,13 @@
       "team": "LAC",
       "status": "IR",
       "body_part": "Hamstring"
+    },
+    {
+      "name": "Brennan Presley",
+      "position": "WR",
+      "team": "LAR",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "British Brooks",
@@ -201,7 +201,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Collarbone"
     },
     {
@@ -252,6 +252,13 @@
       "team": "TEN",
       "status": "IR",
       "body_part": "Shoulder"
+    },
+    {
+      "name": "Chris Boswell",
+      "position": "K",
+      "team": "PIT",
+      "status": "Questionable",
+      "body_part": "Back"
     },
     {
       "name": "Chris Brazzell II",
@@ -418,7 +425,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "status": "Questionable",
+      "status": "Doubtful",
       "body_part": "Knee"
     },
     {
@@ -433,6 +440,13 @@
       "position": "RB",
       "team": "HOU",
       "status": "IR",
+      "body_part": "Foot"
+    },
+    {
+      "name": "David Njoku",
+      "position": "TE",
+      "team": "LAC",
+      "status": "Questionable",
       "body_part": "Foot"
     },
     {
@@ -768,7 +782,7 @@
       "name": "Irvin Charles",
       "position": "WR",
       "team": "SEA",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ribs"
     },
     {
@@ -880,7 +894,7 @@
       "name": "Jalen Reagor",
       "position": "WR",
       "team": "MIA",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Groin"
     },
     {
@@ -947,13 +961,6 @@
       "body_part": "Neck"
     },
     {
-      "name": "Jaylen Wright",
-      "position": "RB",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Shoulder"
-    },
-    {
       "name": "Jaylin Lane",
       "position": "WR",
       "team": "WAS",
@@ -980,13 +987,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Arm"
-    },
-    {
-      "name": "Jeremiyah Love",
-      "position": "RB",
-      "team": "ARI",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Jeremy McNichols",
@@ -1244,7 +1244,7 @@
       "name": "LeQuint Allen Jr.",
       "position": "RB",
       "team": "JAX",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
@@ -1363,7 +1363,7 @@
       "name": "Michael Mayer",
       "position": "TE",
       "team": "LV",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -1423,6 +1423,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Nick Mullens",
+      "position": "QB",
+      "team": "SEA",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Nikola Kalinic",
       "position": "TE",
       "team": "CHI",
@@ -1435,13 +1442,6 @@
       "team": "HOU",
       "status": "Out",
       "body_part": "Quadriceps"
-    },
-    {
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Parris Campbell",
@@ -1486,13 +1486,6 @@
       "body_part": "Knee - MCL"
     },
     {
-      "name": "Quinn Ewers",
-      "position": "QB",
-      "team": "JAX",
-      "status": "Questionable",
-      "body_part": "Hip"
-    },
-    {
       "name": "Rashod Bateman",
       "position": "WR",
       "team": "BAL",
@@ -1517,7 +1510,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Doubtful",
+      "status": "Out",
       "body_part": "Wrist"
     },
     {
@@ -1755,7 +1748,7 @@
       "name": "Tre' Harris",
       "position": "WR",
       "team": "LAC",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Back"
     },
     {
@@ -1813,6 +1806,13 @@
       "team": "NO",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Ty Simpson",
+      "position": "QB",
+      "team": "LAR",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Tyjae Spears",
