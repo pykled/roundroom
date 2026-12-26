@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T16:31:37.452Z",
+  "fetched_at": "2026-12-26T22:11:03.304Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -201,7 +201,7 @@
       "name": "Camden Brown",
       "position": "WR",
       "team": "DAL",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Collarbone"
     },
     {
@@ -236,7 +236,7 @@
       "name": "Chase Brown",
       "position": "RB",
       "team": "CIN",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -254,13 +254,6 @@
       "body_part": "Shoulder"
     },
     {
-      "name": "Chris Boswell",
-      "position": "K",
-      "team": "PIT",
-      "status": "Questionable",
-      "body_part": "Back"
-    },
-    {
       "name": "Chris Brazzell II",
       "position": "WR",
       "team": "CAR",
@@ -273,13 +266,6 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Chris Manhertz",
-      "position": "TE",
-      "team": "NYG",
-      "status": "Questionable",
-      "body_part": "Knee"
     },
     {
       "name": "Chris Oladokun",
@@ -313,7 +299,7 @@
       "name": "Colbie Young",
       "position": "WR",
       "team": "CIN",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ribs"
     },
     {
@@ -418,7 +404,7 @@
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -1468,7 +1454,7 @@
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Knee"
     },
     {
@@ -1524,7 +1510,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Wrist"
     },
     {
@@ -1589,6 +1575,13 @@
       "team": "MIA",
       "status": "IR",
       "body_part": "Calf"
+    },
+    {
+      "name": "Shane Buechele",
+      "position": "QB",
+      "team": "IND",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Shannon Brooks",
@@ -1839,7 +1832,7 @@
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "status": "IR",
+      "status": "Questionable",
       "body_part": "Knee - ACL + MCL"
     },
     {
