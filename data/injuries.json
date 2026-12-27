@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T17:01:19.378Z",
+  "fetched_at": "2026-12-27T22:31:45.756Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -555,6 +555,13 @@
       "body_part": "Groin"
     },
     {
+      "name": "Denzel Boston",
+      "position": "WR",
+      "team": "CLE",
+      "status": "Questionable",
+      "body_part": "Abdomen"
+    },
+    {
       "name": "Derek Carr",
       "position": "QB",
       "team": null,
@@ -616,6 +623,13 @@
       "team": "TEN",
       "status": "Questionable",
       "body_part": null
+    },
+    {
+      "name": "Dont'e Thornton Jr.",
+      "position": "WR",
+      "team": "LV",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Dontayvion Wicks",
@@ -779,6 +793,20 @@
       "body_part": "Elbow"
     },
     {
+      "name": "Garrett Nussmeier",
+      "position": "QB",
+      "team": "KC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
+      "name": "Garrett Wilson",
+      "position": "WR",
+      "team": "NYJ",
+      "status": "Questionable",
+      "body_part": "Hand"
+    },
+    {
       "name": "Gavin Bartholomew",
       "position": "TE",
       "team": "MIN",
@@ -791,6 +819,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "status": "Out",
+      "body_part": "Knee"
     },
     {
       "name": "George Holani",
@@ -847,6 +882,13 @@
       "team": "NYG",
       "status": "IR",
       "body_part": "Achilles"
+    },
+    {
+      "name": "Harrison Butker",
+      "position": "K",
+      "team": "KC",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Hasise Dubois",
@@ -1302,6 +1344,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Kurtis Rourke",
+      "position": "QB",
+      "team": "SF",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Kye Robichaux",
