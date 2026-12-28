@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T22:31:45.756Z",
+  "fetched_at": "2026-12-28T07:05:23.220Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -191,6 +191,13 @@
       "body_part": "Coach's Decision"
     },
     {
+      "name": "Brian Thomas Jr.",
+      "position": "WR",
+      "team": "JAX",
+      "status": "Questionable",
+      "body_part": "Hamstring"
+    },
+    {
       "name": "British Brooks",
       "position": "RB",
       "team": "HOU",
@@ -280,6 +287,13 @@
       "team": "CHI",
       "status": "Out",
       "body_part": "Coach's Decision"
+    },
+    {
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "status": "Questionable",
+      "body_part": "Shoulder"
     },
     {
       "name": "Charlie Jones",
@@ -905,6 +919,13 @@
       "body_part": "Coach's Decision"
     },
     {
+      "name": "Ian Thomas",
+      "position": "TE",
+      "team": "LV",
+      "status": "Out",
+      "body_part": "Head"
+    },
+    {
       "name": "Irv Smith",
       "position": "TE",
       "team": null,
@@ -1227,6 +1248,13 @@
       "body_part": "Back"
     },
     {
+      "name": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "status": "Questionable",
+      "body_part": "Head"
+    },
+    {
       "name": "Josh Oliver",
       "position": "TE",
       "team": "MIN",
@@ -1465,6 +1493,13 @@
       "body_part": "Undisclosed"
     },
     {
+      "name": "Luke Schoonmaker",
+      "position": "TE",
+      "team": "DAL",
+      "status": "Out",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Malik Davis",
       "position": "RB",
       "team": "DAL",
@@ -1575,6 +1610,13 @@
       "team": "SF",
       "status": "Out",
       "body_part": "Achilles"
+    },
+    {
+      "name": "Mike Washington Jr.",
+      "position": "RB",
+      "team": "LV",
+      "status": "Out",
+      "body_part": "Concussion"
     },
     {
       "name": "Mo Alie-Cox",
@@ -2016,13 +2058,6 @@
       "team": "TEN",
       "status": "IR",
       "body_part": "Knee"
-    },
-    {
-      "name": "Tyler Goodson",
-      "position": "RB",
-      "team": "DAL",
-      "status": "Questionable",
-      "body_part": "Knee - ACL + MCL"
     },
     {
       "name": "Tyler Huntley",
