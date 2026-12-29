@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:16:46.486Z",
+  "generated_at": "2026-12-29T03:05:16.708Z",
   "weights": {
     "sleeper": 0.2,
     "fantasypros": 0.55,
@@ -76,7 +76,6 @@
       "sources_count": 1,
       "composite_sf_adp": 9.38,
       "fantasypros_sf_adp": 15.41,
-      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -1728,7 +1727,7 @@
       "sources_count": 1,
       "composite_sf_adp": 97.83,
       "fantasypros_sf_adp": 54.14,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "bye": 6
     },
     {
@@ -2895,7 +2894,7 @@
       "sources_count": 1,
       "composite_sf_adp": 197.99,
       "fantasypros_sf_adp": 197.99,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "bye": 6
     },
     {
@@ -2972,6 +2971,7 @@
       "sources_count": 1,
       "composite_sf_adp": 202.84,
       "fantasypros_sf_adp": 202.32,
+      "injury_status": "Out",
       "bye": 6
     },
     {
@@ -3313,6 +3313,7 @@
       "sources_count": 1,
       "composite_sf_adp": 220.25,
       "fantasypros_sf_adp": 220.25,
+      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -3645,6 +3646,7 @@
       "sources_count": 1,
       "composite_sf_adp": 266.53,
       "fantasypros_sf_adp": 235.28,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -6186,6 +6188,7 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 355.5,
+      "injury_status": "Out",
       "bye": 8
     },
     {
@@ -7374,6 +7377,7 @@
       "underdog_adp": null,
       "sources_count": 1,
       "composite_sf_adp": 463,
+      "injury_status": "Out",
       "bye": 8
     }
   ]

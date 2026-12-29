@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T19:16:46.405Z",
+  "fetched_at": "2026-12-29T03:05:16.606Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -49,13 +49,6 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
-    },
-    {
-      "name": "Amon-Ra St. Brown",
-      "position": "WR",
-      "team": "DET",
-      "status": "Questionable",
-      "body_part": "Ribs"
     },
     {
       "name": "Andre Baccellia",
@@ -373,6 +366,13 @@
       "body_part": "Ribs"
     },
     {
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "team": "LAR",
+      "status": "Questionable",
+      "body_part": "Hip"
+    },
+    {
       "name": "Cole Burgess",
       "position": "WR",
       "team": null,
@@ -630,6 +630,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Dominic Zvada",
+      "position": "K",
+      "team": "NYG",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Donnie Ernsberger",
@@ -947,6 +954,13 @@
       "body_part": "Pectoral"
     },
     {
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "team": "DET",
+      "status": "Out",
+      "body_part": "Coach's Decision"
+    },
+    {
       "name": "Isaiah Bond",
       "position": "WR",
       "team": "CLE",
@@ -964,7 +978,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Ankle"
     },
     {
@@ -1517,8 +1531,8 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Groin"
+      "status": "Out",
+      "body_part": "Abdomen"
     },
     {
       "name": "Mario Williams",
@@ -1787,6 +1801,13 @@
       "body_part": "Coach's Decision"
     },
     {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "Saquon Barkley",
       "position": "RB",
       "team": "PHI",
@@ -1939,6 +1960,13 @@
       "team": "WAS",
       "status": "IR",
       "body_part": "Knee"
+    },
+    {
+      "name": "Thomas Fidone II",
+      "position": "TE",
+      "team": "NYG",
+      "status": "Out",
+      "body_part": "Coach's Decision"
     },
     {
       "name": "Thomas Yassmin",
