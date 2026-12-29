@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T12:53:25.820Z",
+  "fetched_at": "2026-12-29T21:24:39.090Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -245,13 +245,6 @@
       "team": "DAL",
       "status": "IR",
       "body_part": "Collarbone"
-    },
-    {
-      "name": "Carlos Washington Jr.",
-      "position": "RB",
-      "team": "MIA",
-      "status": "Out",
-      "body_part": "Coach's Decision"
     },
     {
       "name": "Carnell Tate",
@@ -504,6 +497,13 @@
       "team": "LAR",
       "status": "IR",
       "body_part": "Hamstring"
+    },
+    {
+      "name": "David Martin-Robinson",
+      "position": "TE",
+      "team": "TEN",
+      "status": "IR",
+      "body_part": "Undisclosed"
     },
     {
       "name": "David Montgomery",
@@ -985,8 +985,8 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "status": "Questionable",
-      "body_part": "Hand"
+      "status": "Out",
+      "body_part": "Thumb"
     },
     {
       "name": "J'Mon Moore",
@@ -1545,7 +1545,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Abdomen"
     },
     {
@@ -2205,6 +2205,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Hamstring"
+    },
+    {
+      "name": "Xavier Worthy",
+      "position": "WR",
+      "team": "KC",
+      "status": "Questionable",
+      "body_part": "Shoulder"
     },
     {
       "name": "Zach Charbonnet",
