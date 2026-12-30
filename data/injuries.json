@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T21:24:39.090Z",
+  "fetched_at": "2026-12-30T02:51:35.843Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -329,6 +329,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "status": "Questionable",
+      "body_part": "Neck"
     },
     {
       "name": "Chris Thompson",
@@ -1423,13 +1430,6 @@
       "body_part": "Knee"
     },
     {
-      "name": "Kyron Hudson",
-      "position": "WR",
-      "team": null,
-      "status": "Questionable",
-      "body_part": "Undisclosed"
-    },
-    {
       "name": "LaJohntay Wester",
       "position": "WR",
       "team": "NYG",
@@ -1615,7 +1615,7 @@
       "name": "Michael Mayer",
       "position": "TE",
       "team": "LV",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Knee"
     },
     {
@@ -1890,6 +1890,13 @@
       "team": null,
       "status": "NA",
       "body_part": "Undisclosed"
+    },
+    {
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Questionable",
+      "body_part": "Illness"
     },
     {
       "name": "Stephen Carlson",
