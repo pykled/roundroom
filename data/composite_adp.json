@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:59:10.112Z",
+  "generated_at": "2026-12-31T23:47:15.025Z",
   "weights": {
     "sleeper": 0.2,
     "fantasypros": 0.55,
@@ -35,6 +35,7 @@
       "sources_count": 1,
       "composite_sf_adp": 3.57,
       "fantasypros_sf_adp": 7.57,
+      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -101,6 +102,7 @@
       "sources_count": 1,
       "composite_sf_adp": 14.67,
       "fantasypros_sf_adp": 22.34,
+      "injury_status": "Doubtful",
       "bye": 8
     },
     {
@@ -1743,7 +1745,7 @@
       "sources_count": 1,
       "composite_sf_adp": 132.01,
       "fantasypros_sf_adp": 134.98,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "bye": 5
     },
     {
@@ -1757,6 +1759,7 @@
       "sources_count": 1,
       "composite_sf_adp": 149.19,
       "fantasypros_sf_adp": 140.21,
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -1862,6 +1865,7 @@
       "sources_count": 1,
       "composite_sf_adp": 100.96,
       "fantasypros_sf_adp": 141.19,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -1940,6 +1944,7 @@
       "sources_count": 1,
       "composite_sf_adp": 150.32,
       "fantasypros_sf_adp": 168,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -3101,6 +3106,7 @@
       "sources_count": 1,
       "composite_sf_adp": 212.14,
       "fantasypros_sf_adp": 212.14,
+      "injury_status": "Questionable",
       "bye": 8
     },
     {
@@ -3463,7 +3469,6 @@
       "sources_count": 1,
       "composite_sf_adp": 226.12,
       "fantasypros_sf_adp": 226.12,
-      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -3848,6 +3853,7 @@
       "sources_count": 1,
       "composite_sf_adp": 243.22,
       "fantasypros_sf_adp": 243.22,
+      "injury_status": "Questionable",
       "bye": 11
     },
     {
@@ -4918,7 +4924,6 @@
       "sources_count": 1,
       "composite_sf_adp": 282,
       "fantasypros_sf_adp": 282,
-      "injury_status": "Questionable",
       "bye": 6
     },
     {
@@ -7219,7 +7224,7 @@
       "sources_count": 1,
       "composite_sf_adp": 334.5,
       "fantasypros_sf_adp": 334.5,
-      "injury_status": "Out",
+      "injury_status": "IR",
       "bye": 14
     },
     {

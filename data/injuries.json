@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T17:59:10.037Z",
+  "fetched_at": "2026-12-31T23:47:14.942Z",
   "players": [
     {
       "name": "A.J. Brown",
@@ -145,7 +145,7 @@
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Hamstring"
     },
     {
@@ -282,6 +282,13 @@
       "body_part": "Knee - Meniscus"
     },
     {
+      "name": "Christian McCaffrey",
+      "position": "RB",
+      "team": "SF",
+      "status": "Doubtful",
+      "body_part": "Abdomen"
+    },
+    {
       "name": "CJ Donaldson",
       "position": "RB",
       "team": "NO",
@@ -383,6 +390,13 @@
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "team": "NYG",
       "status": "Questionable",
       "body_part": "Knee"
     },
@@ -490,6 +504,13 @@
       "team": null,
       "status": "Questionable",
       "body_part": "Groin"
+    },
+    {
+      "name": "Denzel Boston",
+      "position": "WR",
+      "team": "CLE",
+      "status": "Questionable",
+      "body_part": "Hamstring"
     },
     {
       "name": "Derek Carr",
@@ -856,6 +877,13 @@
       "body_part": "Knee - ACL"
     },
     {
+      "name": "Jahmyr Gibbs",
+      "position": "RB",
+      "team": "DET",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Jake Bentley",
       "position": "QB",
       "team": null,
@@ -896,13 +924,6 @@
       "team": "PHI",
       "status": "IR",
       "body_part": "Calf"
-    },
-    {
-      "name": "Jalen Reagor",
-      "position": "WR",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Groin"
     },
     {
       "name": "Jalen Royals",
@@ -1062,7 +1083,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Ankle"
     },
     {
@@ -1073,11 +1094,11 @@
       "body_part": "Back"
     },
     {
-      "name": "Josh Cameron",
-      "position": "WR",
-      "team": "JAX",
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "team": "GB",
       "status": "Questionable",
-      "body_part": "Head"
+      "body_part": "Quadriceps"
     },
     {
       "name": "Josh Oliver",
@@ -1206,6 +1227,13 @@
       "body_part": "Foot"
     },
     {
+      "name": "Kyle Williams",
+      "position": "WR",
+      "team": "NE",
+      "status": "Questionable",
+      "body_part": "Knee"
+    },
+    {
       "name": "LaJohntay Wester",
       "position": "WR",
       "team": "NYG",
@@ -1293,7 +1321,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "status": "Out",
+      "status": "IR",
       "body_part": "Ankle"
     },
     {
@@ -1444,11 +1472,11 @@
       "body_part": "Undisclosed"
     },
     {
-      "name": "Nate Boerkircher",
-      "position": "TE",
-      "team": "JAX",
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "team": "HOU",
       "status": "Questionable",
-      "body_part": "Illness"
+      "body_part": "Concussion"
     },
     {
       "name": "Nikola Kalinic",
@@ -1463,13 +1491,6 @@
       "team": "HOU",
       "status": "Out",
       "body_part": "Quadriceps"
-    },
-    {
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "team": "MIA",
-      "status": "Questionable",
-      "body_part": "Ankle"
     },
     {
       "name": "Parris Campbell",
@@ -1948,6 +1969,13 @@
       "body_part": "Oblique"
     },
     {
+      "name": "Woody Marks",
+      "position": "RB",
+      "team": "HOU",
+      "status": "Questionable",
+      "body_part": "Ankle"
+    },
+    {
       "name": "Xavier Legette",
       "position": "WR",
       "team": "CAR",
@@ -1965,7 +1993,7 @@
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "status": "Questionable",
+      "status": "Out",
       "body_part": "Shoulder"
     },
     {
